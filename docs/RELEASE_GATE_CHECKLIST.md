@@ -1,4 +1,53 @@
-# Current release gate — 28 November 2026
+# Current release gate — 29 November 2026
+
+**Overall decision: HOLD — no upload, schedule, publication or public automation is authorized.**
+
+## Git and pull requests
+
+- Implementation branch `codex/marketing-machine-audit-fixes`, HEAD `a7e9bd136639fb5af1bb63314dded82318eba83a`; main and merge base `3795519ccbf58fd02d74458624b58dd2e44a88c0`.
+- Divergence: **5,861 ahead / 0 behind**; PR #1 reports **592 changed files**.
+- [PR #1](https://github.com/clickerrish-art/YT-AUTO-VISE/pull/1): **OPEN / DRAFT / UNMERGED / mergeable=true**.
+- [PR #7](https://github.com/clickerrish-art/YT-AUTO-VISE/pull/7): **OPEN / DRAFT / UNMERGED / mergeable=false**, head `7449c1b61dcd26811ee6e6d416a02180a7f1c1ec`, 19 changed files; zero exact-head Actions runs and zero combined-status contexts.
+- Main branch API reports `protected=false`. No branch protection was changed; no main write, merge, close, ready-for-review change, rebase, reset, force-push or history rewrite occurred.
+
+## Exact-SHA CI — `a7e9bd136639fb5af1bb63314dded82318eba83a`
+
+**18 Actions runs: 17 success, 1 failure, 0 active; combined status contexts: 0.**
+
+- [Automation 46240117472](https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/46240117472): 1,159/1,159 Node tests passed across 194 files; zero failures/skips; locked install, npm audit (0 vulnerabilities), FFmpeg/ffprobe, syntax and campaign/queue safeguards passed.
+- [Isolated baseline 46240117618](https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/46240117618): main passed 54 Node / 8 Python; candidate passed 1,159 Node / 113 Python; all installs and test commands exited 0.
+- Content quality, metadata, queue readiness, dashboard browser E2E (41/41), deployment recovery, runner bridge, durable state, read-only staging, branch inventory, Meta read-only and Nature Frontiers safety workflows passed.
+- [Production readiness 46240117536](https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/46240117536): **HOLD — 35 blockers**. Its fail-closed workflow failure is expected and is not a test-suite regression.
+
+## Acceptance and matrices
+
+- Stored 89-row status totals remain **71 PASS / 0 FAIL / 8 NOT_TESTED / 10 BLOCKED**; full requirement re-evaluation is incomplete.
+- Ten selected current-head rows were refreshed: **68 PASS / 0 FAIL / 8 NOT_TESTED / 1 PASS_STAGING / 12 BLOCKED** across the current-head classification.
+- API matrix: 50 routes; 41 PASS / 0 NOT_TESTED / 9 BLOCKED; 50/50 auth-negative checks. API-001 remains BLOCKED.
+- Dashboard matrix: 121 controls, 17 forms, 104 form-owned, 17 standalone, 15 cross-cutting dimensions; browser E2E 41/41 PASS. DASH-001 remains NOT_TESTED pending exhaustive per-control acceptance.
+
+## YouTube spacing and destination
+
+- Last complete authenticated SonicVhibez history check remains 23 November: one public 20-second legacy Short, zero private/unlisted items. Last known publication: **22 October 2026, 17:05:56 SAST**.
+- Historical elapsed gap to 29 November 10:03:19 SAST is **37 days, 16 hours, 57 minutes, 23 seconds**. This is not current clearance: post-23-November history and the full destination schedule are not visible; owner upload-attempt attestation is stale after 18 November.
+- **72-hour spacing UNVERIFIED.** No timestamp assigned; no scheduling or publication.
+
+## Promotional drafts and Metricool
+
+- Week of 30 November: two existing private DRAFT_ONLY Shorts; no third added.
+- Week of 7 December: two private DRAFT_ONLY Shorts (011/012), with qualitative SEO evidence only and approved Vault direct-sales disclosure.
+- Week of 11 January: Short 022 added beside 021; exactly two private DRAFT_ONLY Shorts.
+- No final MP4, approved narration, synchronized captions or final thumbnail verified. No publication timestamps.
+- Historical 8,456 monthly-search / 18 competition vidIQ estimate is not re-verified and is not current SEO evidence. No measured volume was available.
+- Metricool exposes only Nature Frontiers SA brand 8094526; scheduled-post query 29 November–28 February returned zero. Legacy 7545638 returns 403. Draft inventory and provider autoPublish flags are not exposed; Nature Frontiers provider-side draft/auto-publish state remains UNVERIFIED. Local publishing-disabled/dry-run/emergency-stop flags remain in place.
+
+Public publishing, scheduling, uploads, account reconnection, paid spend and auto-publishing remain disabled. HeyGen was not used. Safari affiliate remains inactive. Original media, rights, approved narration, final assets, hash-bound human review, fresh YouTube history/attempt attestation and destination-safe end-to-end test remain blockers.
+
+**Next action:** continue owner-independent exact-SHA API/dashboard acceptance work while keeping release HOLD; do not schedule until complete SonicVhibez history and destination queue are inspectable.
+
+---
+
+# Historical release gate — 28 November 2026
 
 **Decision: HOLD.** No SonicVhibez upload, schedule, publication or public automation is authorized.
 

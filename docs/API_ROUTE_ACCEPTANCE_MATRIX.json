@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T09:38:59+02:00",
+  "generatedAt": "2026-11-29T10:03:19+02:00",
   "repository": "clickerrish-art/YT-AUTO-VISE",
   "branch": "codex/marketing-machine-audit-fixes",
-  "testedSourceTestSha": "f547cecf9c330791a1dfe677da072cdfb50058e2",
+  "testedSourceTestSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
   "liveMainSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
   "mergeBaseSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
   "inventory": {
@@ -2316,25 +2316,23 @@
     "branchProtection": "UNVERIFIED_HTTP_403"
   },
   "currentHeadEvidence": {
-    "sourceTestSha": "e941a32e36e2fe07c81814b6a1da34127efb202d",
-    "automationRunId": 45582470326,
-    "automationRun": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/45582470326",
+    "sourceTestSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
+    "automationRunId": 46240117472,
     "nodeTestFiles": 194,
-    "nodeTests": 1154,
+    "nodeTests": 1159,
     "pythonTests": 113,
-    "pythonEvidenceSha": "e941a32e36e2fe07c81814b6a1da34127efb202d",
+    "pythonEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
     "skipped": 0,
     "npmAuditVulnerabilities": 0,
-    "npmAuditEvidenceSha": "e941a32e36e2fe07c81814b6a1da34127efb202d",
     "authNegativePass": 50,
     "overallPass": 41,
     "overallNotTested": 0,
     "overallBlocked": 9,
     "browserE2EStatus": "PASS",
-    "lastBrowserEvidenceSha": "e941a32e36e2fe07c81814b6a1da34127efb202d",
-    "lastBrowserRunId": 45582470207,
-    "lastBrowserRun": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/45582470207",
-    "note": "Exact source/test SHA e941a32e36e2fe07c81814b6a1da34127efb202d: endpoint-specific local route tests are included in the full 1,154-test Node regression across 194 files; 113 Python tests, 50/50 protected-route authentication-negative checks and 41/41 Chromium dashboard journeys passed; npm audit reports zero vulnerabilities. This is local application/deterministic-fixture evidence only, not live provider acceptance, production deployment or remote publication."
+    "lastBrowserEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
+    "lastBrowserRunId": 46240117466,
+    "browserJourneys": 41,
+    "note": "Exact candidate source/test SHA passed Node/Python baseline and browser E2E. Route classifications remain 41 PASS / 9 owner-provider BLOCKED; live provider acceptance is not inferred."
   },
   "latestRegressionEvidence": {
     "recordedAt": "2026-11-20T16:57:46Z",
@@ -2365,7 +2363,7 @@
     "overallPass": 41,
     "overallNotTested": 0,
     "overallBlocked": 9,
-    "sourceTestSha": "f547cecf9c330791a1dfe677da072cdfb50058e2"
+    "sourceTestSha": "a7e9bd136639fb5af1bb63314dded82318eba83a"
   },
   "latestCurrentHeadAuthenticationEvidence": {
     "sourceSha": "34be9880d71b487b7aa8a7db99dbd6e0162a5b81",
@@ -2579,111 +2577,41 @@
     "publishingEnabled": false,
     "productionApproval": "NOT_GRANTED"
   },
-  "latestExactHead": "f547cecf9c330791a1dfe677da072cdfb50058e2",
+  "latestExactHead": "a7e9bd136639fb5af1bb63314dded82318eba83a",
   "latestExactHeadEvidence": {
-    "recordedAt": "2026-11-26",
-    "sourceTestSha": "f547cecf9c330791a1dfe677da072cdfb50058e2",
-    "automationRunId": 45781400262,
-    "automationRun": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/45781400262",
+    "recordedAt": "2026-11-29",
+    "sourceTestSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
+    "automationRunId": 46240117472,
     "nodeTestFiles": 194,
-    "nodeTests": 1154,
+    "nodeTests": 1159,
     "nodeFailed": 0,
     "nodeSkipped": 0,
     "pythonTests": 113,
     "pythonFailed": 0,
     "pythonSkipped": 0,
     "npmAuditVulnerabilities": 0,
-    "browserRunId": 45781400241,
-    "browserRun": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/45781400241",
-    "browserEvidenceSha": "f547cecf9c330791a1dfe677da072cdfb50058e2",
+    "browserRunId": 46240117466,
+    "browserEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
     "browserJourneys": 41,
     "browserPassed": 41,
-    "browserFailed": 0,
-    "browserSkipped": 0,
-    "productionReadinessRunId": 45781400178,
-    "productionReadinessStatus": "HOLD",
-    "productionReadinessBlockers": 35,
-    "readinessArtifactId": 14944665086,
-    "readinessArtifactSha256": "sha256:8ae52e821a96e02fd6325905b9d5d64fb46c9309f138b9885acc27b622cd73f9",
     "apiRoutes": {
       "routes": 50,
       "positivePass": 41,
       "notTested": 0,
       "blocked": 9,
       "authNegativePass": 50,
-      "sourceTestSha": "f547cecf9c330791a1dfe677da072cdfb50058e2"
+      "previousRouteSpecificPositiveEvidenceSha": "f547cecf9c330791a1dfe677da072cdfb50058e2"
     },
+    "liveProviderAcceptance": "NOT_TESTED",
     "baselineComparison": {
+      "runId": 46240117618,
       "status": "PASS",
-      "runId": 45781400353,
-      "run": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/45781400353",
-      "mainSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
-      "candidateSha": "f547cecf9c330791a1dfe677da072cdfb50058e2"
+      "mainNodeTests": 54,
+      "mainPythonTests": 8,
+      "candidateNodeTests": 1159,
+      "candidatePythonTests": 113
     },
-    "branchInventory": {
-      "runId": 45162303393,
-      "artifactId": 14810998321,
-      "artifactSha256": "sha256:845319ce728874137e9c712ee27c1e82e56061c4aed3549eccda657347858348",
-      "head": "a7e8cb38c39444632bd22d603811217fea1527e0",
-      "aheadBy": 5664,
-      "behindBy": 0,
-      "changedFiles": 552,
-      "deletions": 0,
-      "criticalModules": 17,
-      "workingTreeClean": true,
-      "patchEquivalentCommits": 0
-    },
-    "currentBranchTip": {
-      "head": "34be9880d71b487b7aa8a7db99dbd6e0162a5b81",
-      "aheadBy": 5811,
-      "behindBy": 0,
-      "changedFiles": 586
-    },
-    "queueReadiness": {
-      "status": "PASS_FAIL_CLOSED",
-      "runId": 45162303581,
-      "url": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/45162303581",
-      "artifactId": 14813085678,
-      "artifactSha256": "sha256:8f2651703e7fb666609b8aadcc6ff66883e10ab319fd7d30e493fd636dad76c5",
-      "ownerQueueIdentityApproval": "BLOCKED_ABSENT",
-      "dispatchAllowed": false
-    },
-    "sourceBundle": {
-      "status": "BEHIND_CURRENT_BRANCH_BY_2_COMMITS",
-      "runId": 45160289555,
-      "artifactId": 14809444411,
-      "artifactSha256": "sha256:b71a5a909f4613e5ef6d8aad4ab9483014115f15ec078c729647699384c54b92",
-      "sourceSha": "b7a8084279b188fc150de82a5b8e935e77d74c49",
-      "commitsBehind": 2
-    },
-    "youtubeInventory": {
-      "status": "PASS_READ_ONLY",
-      "runId": 45160289448,
-      "artifactId": 14810127143,
-      "artifactSha256": "sha256:2484a419b156967339d08b5f75fdf28585af39970bda0a1631125a28e7ceeb6e",
-      "sourceSha": "b7a8084279b188fc150de82a5b8e935e77d74c49",
-      "publicItems": 1,
-      "privateItems": 0,
-      "unlistedItems": 0,
-      "channelHandle": "@sonicvhibez",
-      "videoId": "LjePS02hA1o",
-      "format": "prior owner-reviewed legacy Short",
-      "ownerAttemptAttestationValidThrough": "2026-11-18"
-    },
-    "publishingEnabled": false,
-    "releaseDecision": "HOLD",
-    "branchInventoryRunId": 45441149946,
-    "branchInventoryArtifactId": 14943058127,
-    "branchInventoryArtifactSha256": "sha256:c2214bf8b55ee7c8d8c5e9d3e0f12eb9e9c52219929d1508a631f90dc2fe2a48",
-    "branch": {
-      "head": "e941a32e36e2fe07c81814b6a1da34127efb202d",
-      "mainSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
-      "mergeBaseSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
-      "aheadBy": 5822,
-      "behindBy": 0,
-      "changedFiles": 586
-    },
-    "branchProtection": "DISABLED_ON_MAIN_AND_IMPLEMENTATION_BRANCH"
+    "note": "Exact current source/test SHA passed Node/Python baselines and 41/41 browser journeys. API matrix remains 41 PASS / 9 owner-provider BLOCKED; no new live provider acceptance was promoted."
   },
   "branchProtectionEvidence": {
     "observedAt": "2026-11-25T09:21:57Z",
@@ -2716,21 +2644,21 @@
     "mainSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0"
   },
   "dailyLiveRefresh": {
-    "recordedAt": "2026-11-28T09:38:59+02:00",
+    "recordedAt": "2026-11-29T10:03:19+02:00",
     "implementationBranch": "codex/marketing-machine-audit-fixes",
-    "branchHead": "549e025b9f48fc3874fbfe74ad101a4b12d95706",
+    "branchHead": "a7e9bd136639fb5af1bb63314dded82318eba83a",
     "mainSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
     "mergeBaseSha": "3795519ccbf58fd02d74458624b58dd2e44a88c0",
-    "aheadBy": 5852,
+    "aheadBy": 5861,
     "behindBy": 0,
-    "changedFiles": 591,
+    "changedFiles": 592,
     "pr1": {
       "state": "open",
       "draft": true,
       "merged": false,
       "mergeable": true,
-      "headSha": "549e025b9f48fc3874fbfe74ad101a4b12d95706",
-      "changedFiles": 591,
+      "headSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
+      "changedFiles": 592,
       "url": "https://github.com/clickerrish-art/YT-AUTO-VISE/pull/1"
     },
     "pr7": {
@@ -2744,20 +2672,28 @@
       "combinedStatusContexts": 0,
       "url": "https://github.com/clickerrish-art/YT-AUTO-VISE/pull/7"
     },
-    "ci": {
-      "exactHead": "549e025b9f48fc3874fbfe74ad101a4b12d95706",
-      "automationRunId": 46123447684,
+    "currentHeadCi": {
+      "totalRuns": 18,
+      "completedSuccess": 17,
+      "completedFailure": 1,
+      "active": 0,
+      "combinedStatusContexts": 0,
+      "automationRunId": 46240117472,
+      "automationStatus": "PASS",
       "nodeTests": 1159,
-      "nodePassed": 1153,
-      "nodeFailed": 6,
+      "nodePassed": 1159,
+      "nodeFailed": 0,
       "nodeSkipped": 0,
+      "pythonTests": 113,
+      "pythonFailed": 0,
+      "pythonSkipped": 0,
       "npmAuditVulnerabilities": 0,
-      "pythonStatus": "NOT_RUN_AFTER_NODE_TEST_FAILURE",
-      "browserRunId": 46123447748,
-      "browserStatus": "PASS",
-      "browserPassed": 41,
-      "browserFailed": 0,
-      "productionReadinessRunId": 46123447609,
+      "baselineComparisonRunId": 46240117618,
+      "baselineComparisonStatus": "PASS",
+      "dashboardRunId": 46240117466,
+      "dashboardStatus": "PASS",
+      "dashboardJourneys": 41,
+      "productionReadinessRunId": 46240117536,
       "productionReadinessStatus": "HOLD",
       "productionReadinessBlockers": 35
     },
@@ -2770,7 +2706,7 @@
       "authNegativePass": 50,
       "currentHeadPositiveAcceptance": "NOT_REEVALUATED"
     },
-    "note": "The source-derived 50-route inventory and last exact route evidence remain unchanged. Current branch CI is recorded separately; the six acceptance-register note failures do not promote or erase provider/owner route blockers."
+    "note": "Exact current-head CI suite passed. Route inventory remains 41/50 PASS and nine owner/provider blocked; no live provider acceptance was promoted."
   },
   "currentHeadEvidenceNote": "Last route-specific positive evidence remains exact SHA f547cecf9c330791a1dfe677da072cdfb50058e2: 50 routes, 41 PASS, 9 BLOCKED, 50/50 authentication-negative checks. The live implementation branch is now 549e025b9f48fc3874fbfe74ad101a4b12d95706 (5,852 ahead / 0 behind, 591 changed files); the exact-head regression run has six acceptance-register note assertion failures, so no new positive route acceptance is promoted. API-001 remains BLOCKED by owner/provider prerequisites."
 }
