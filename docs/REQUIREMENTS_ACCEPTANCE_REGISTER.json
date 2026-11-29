@@ -645,7 +645,7 @@
       "assessmentCommitSha": "41bd4de95d876c9778a4993a0e67ac207d1379ff",
       "acceptanceCriterion": "Isolated two-process contention, crash/failure injection, uncertain remote outcome, ledger corruption, backup/restore and restart tests preserve evidence and prevent duplicate side effects.",
       "lastVerifiedStatus": "PASS",
-      "currentHeadStatus": "PASS",
+      "currentHeadStatus": "PASS_STAGING",
       "currentHeadEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
       "currentHeadEvidenceNote": "PASS — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a: deployment recovery smoke 46240117492, runner-bridge safety 46240117496, durable-state unit 46240117585 and durable-state PR validation 46240117592 all passed. These are deterministic/isolated checks, not proof of production D1/Worker deployment or live recovery.",
       "currentHeadEvidenceUpdatedAt": "2026-11-29T08:03:19Z",
@@ -4520,8 +4520,9 @@
         "BLOCKED": 10
       },
       "currentHeadStatusCounts": {
-        "PASS": 69,
+        "PASS": 68,
         "NOT_TESTED": 8,
+        "PASS_STAGING": 1,
         "BLOCKED": 12
       },
       "requirementRowsReevaluated": false,
@@ -5926,8 +5927,9 @@
     "fullRequirementReevaluation": false,
     "externalAcceptancePromoted": 0,
     "currentHeadStatusCounts": {
-      "PASS": 69,
+      "PASS": 68,
       "NOT_TESTED": 8,
+      "PASS_STAGING": 1,
       "BLOCKED": 12
     },
     "exactCi": {
@@ -5966,8 +5968,9 @@
     "note": "Ten selected code-controlled acceptance rows refreshed against exact current HEAD. Full 89-row requirement re-evaluation remains false; no external/provider/owner acceptance was promoted."
   },
   "currentHeadStatusCounts": {
-    "PASS": 69,
+    "PASS": 68,
     "NOT_TESTED": 8,
+    "PASS_STAGING": 1,
     "BLOCKED": 12
   },
   "latestProductionReadiness": {
@@ -6200,8 +6203,9 @@
         "BLOCKED": 10
       },
       "currentHeadStatusCounts": {
-        "PASS": 69,
+        "PASS": 68,
         "NOT_TESTED": 8,
+        "PASS_STAGING": 1,
         "BLOCKED": 12
       },
       "requirementRowsReevaluated": false,
@@ -6585,8 +6589,9 @@
         "BLOCKED": 10
       },
       "currentHeadStatusCounts": {
-        "PASS": 69,
+        "PASS": 68,
         "NOT_TESTED": 8,
+        "PASS_STAGING": 1,
         "BLOCKED": 12
       },
       "requirementRowsReevaluated": false,
