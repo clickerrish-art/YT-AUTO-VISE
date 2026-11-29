@@ -2180,7 +2180,7 @@
             "provider": "web_search",
             "type": "qualitative_search_intent",
             "researchedAt": "2026-11-29T10:03:19+02:00",
-            "note": "Qualitative intent only: search results surface questions about wildlife documentary script structure, narration accuracy, matching commentary to visible animal behaviour and avoiding misleading reconstructions. No measured global volume, competition score, autocomplete count or trend metric was available.",
+            "note": "Qualitative search-intent evidence only. Search results surface practical questions about wildlife documentary script structure, narration accuracy, matching commentary to visible animal behaviour and avoiding misleading reconstructions. No measured global search volume, competition score, autocomplete count or trend metric was available.",
             "sources": [
               {
                 "title": "Recording the Natural World — BBC Editorial Policy Guidance Note",
@@ -2203,7 +2203,7 @@
             "provider": "web_search",
             "type": "qualitative_search_intent",
             "researchedAt": "2026-11-29T10:03:19+02:00",
-            "note": "Qualitative intent only: search results surface questions about wildlife documentary script structure, narration accuracy, matching commentary to visible animal behaviour and avoiding misleading reconstructions. No measured global volume, competition score, autocomplete count or trend metric was available.",
+            "note": "Qualitative search-intent evidence only. Search results surface practical questions about wildlife documentary script structure, narration accuracy, matching commentary to visible animal behaviour and avoiding misleading reconstructions. No measured global search volume, competition score, autocomplete count or trend metric was available.",
             "sources": [
               {
                 "title": "Recording the Natural World — BBC Editorial Policy Guidance Note",
@@ -2235,7 +2235,7 @@
             "relationshipStatus": "OWNER_CONFIRMED_DIRECT_SALES",
             "requiredBeforeRelease": true,
             "approvedAt": "2026-11-10T07:00:36+02:00",
-            "approvalReference": "Owner supplied the exact disclosure: “This product is sold through my own Selar business; purchases generate revenue for my business.” This wording applies only to the Complete YouTube Wildlife Creator's Vault promotion."
+            "approvalReference": "Owner supplied this exact viewer-facing disclosure in a user-authored ChatGPT message on 2026-11-10 at 07:00:36+02:00: “This product is sold through my own Selar business; purchases generate revenue for my business.” The owner followed on 2026-11-10 at 07:23:41+02:00 with an instruction to proceed to completion while guarding against policy violations. This wording applies only to the Complete YouTube Wildlife Creator's Vault promotion."
           },
           "productionChecklist": [
             "Log actual species, location, capture date and visible behaviour for every shot; do not infer an event from a filename.",
