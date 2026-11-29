@@ -1046,22 +1046,22 @@
             "provider": "web_search",
             "type": "qualitative_search_intent",
             "researchedAt": "2026-11-29T09:35:33+02:00",
-            "note": "Exact and related web searches for wildlife video editing and nature-documentary editing surfaced creator tutorials and specialist guidance on footage review, species/behaviour accuracy, pacing, music, colour and natural-sound editing. These results support a practical editing-workflow query, not a measured demand or ranking claim. No measured global search volume, competition score, YouTube autocomplete count or trend metric was available. No paid vidIQ credits were used.",
+            "note": "Qualitative search-intent evidence only; no measured volume, competition score, YouTube autocomplete count or trend metric was available. Exact and related web searches for wildlife video editing and nature-documentary editing surfaced creator tutorials and specialist guidance on footage review, species/behaviour accuracy, pacing, music, colour and natural-sound editing. These results support a practical editing-workflow query, not a measured demand or ranking claim. No paid vidIQ credits were used.",
             "sources": [
               {
                 "title": "How to Edit Nature and Animal Documentary Videos (2026) — Umbrella Creators",
                 "url": "https://umbrellacreators.com/blog/how-to-edit-nature-and-animal-documentary-videos",
-                "whyRelevant": "Covers species verification, matching observed behaviour to narration, pacing, frame-rate choices and rebuilding authentic location sound."
+                "whyRelevant": "Search result was indexed as published last month (October 2026). Covers species verification, matching observed behaviour to narration, pacing, frame-rate choices and rebuilding authentic location sound."
               },
               {
                 "title": "How I edit my wildlife videos (full tutorial) — Lunaire / Marc Schoeffel",
                 "url": "https://www.youtube.com/watch?v=Dy9VvYAyBxM",
-                "whyRelevant": "A creator tutorial covers importing and reviewing wildlife footage, enhancement, slow motion, music/text, colour grading and export."
+                "whyRelevant": "Published 16 April 2026. Creator tutorial covers importing and reviewing wildlife footage, enhancement, slow motion, music/text, colour grading and export."
               },
               {
                 "title": "Creating Authentic Nature Sounds for Wildlife Documentaries and Films — Audio Scene",
                 "url": "https://www.audioscene.org/article/creating-authentic-nature-sounds-for-wildlife-documentaries-and-films",
-                "whyRelevant": "Discusses field recording and post-production, including preserving natural ambience while removing distractions and balancing sound layers."
+                "whyRelevant": "Specialist field-audio guide covering post-production, preserving natural ambience while removing distractions and balancing sound layers."
               }
             ]
           },
@@ -1099,22 +1099,22 @@
             "provider": "web_search",
             "type": "qualitative_search_intent",
             "researchedAt": "2026-11-29T09:35:33+02:00",
-            "note": "Exact and related web searches for wildlife video editing and nature-documentary editing surfaced creator tutorials and specialist guidance on footage review, species/behaviour accuracy, pacing, music, colour and natural-sound editing. These results support a practical editing-workflow query, not a measured demand or ranking claim. No measured global search volume, competition score, YouTube autocomplete count or trend metric was available. No paid vidIQ credits were used.",
+            "note": "Qualitative search-intent evidence only; no measured volume, competition score, YouTube autocomplete count or trend metric was available. Exact and related web searches for wildlife video editing and nature-documentary editing surfaced creator tutorials and specialist guidance on footage review, species/behaviour accuracy, pacing, music, colour and natural-sound editing. These results support a practical editing-workflow query, not a measured demand or ranking claim. No paid vidIQ credits were used.",
             "sources": [
               {
                 "title": "How to Edit Nature and Animal Documentary Videos (2026) — Umbrella Creators",
                 "url": "https://umbrellacreators.com/blog/how-to-edit-nature-and-animal-documentary-videos",
-                "whyRelevant": "Covers species verification, matching observed behaviour to narration, pacing, frame-rate choices and rebuilding authentic location sound."
+                "whyRelevant": "Search result was indexed as published last month (October 2026). Covers species verification, matching observed behaviour to narration, pacing, frame-rate choices and rebuilding authentic location sound."
               },
               {
                 "title": "How I edit my wildlife videos (full tutorial) — Lunaire / Marc Schoeffel",
                 "url": "https://www.youtube.com/watch?v=Dy9VvYAyBxM",
-                "whyRelevant": "A creator tutorial covers importing and reviewing wildlife footage, enhancement, slow motion, music/text, colour grading and export."
+                "whyRelevant": "Published 16 April 2026. Creator tutorial covers importing and reviewing wildlife footage, enhancement, slow motion, music/text, colour grading and export."
               },
               {
                 "title": "Creating Authentic Nature Sounds for Wildlife Documentaries and Films — Audio Scene",
                 "url": "https://www.audioscene.org/article/creating-authentic-nature-sounds-for-wildlife-documentaries-and-films",
-                "whyRelevant": "Discusses field recording and post-production, including preserving natural ambience while removing distractions and balancing sound layers."
+                "whyRelevant": "Specialist field-audio guide covering post-production, preserving natural ambience while removing distractions and balancing sound layers."
               }
             ]
           },
