@@ -107,8 +107,8 @@ test("API and dashboard acceptance statuses retain their exact evidence boundari
   const worker = byId("SCHED-WORKER-DISPATCH-001");
   assert.equal(worker.status, "NOT_TESTED");
   assert.equal(worker.currentHeadEvidenceSha, liveHeadSha);
-  assert.match(worker.currentHeadEvidenceNote, /all 38 test\/worker-runner\.test\.mjs cases/);
-  assert.match(worker.currentHeadEvidenceNote, /retained process lock when cooldown persistence fails/);
+  assert.match(worker.currentHeadEvidenceNote, /persisted HTTP 409 preflight cooldown across restart/);
+  assert.match(worker.currentHeadEvidenceNote, /fail-stop behaviour on persistence failure/i);
   assert.match(worker.currentHeadEvidenceNote, /Live production Worker dispatch remains NOT_TESTED/i);
 
   const scheduler = byId("SCHED-001");
