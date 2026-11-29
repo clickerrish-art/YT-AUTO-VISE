@@ -114,7 +114,7 @@ test("API and dashboard acceptance statuses retain their exact evidence boundari
   const scheduler = byId("SCHED-001");
   assert.equal(scheduler.status, "NOT_TESTED");
   assert.equal(scheduler.currentHeadEvidenceSha, liveHeadSha);
-  assert.match(scheduler.currentHeadEvidenceNote, /manual\/local\/third-party attempt attestation/i);
+  assert.match(scheduler.currentHeadEvidenceNote, /owner attestation for manual\/local\/third-party attempts is stale/i);
   assert.match(scheduler.nextAction, /fresh owner attestation/);
 
   const deployment = byId("DEPLOY-001");
