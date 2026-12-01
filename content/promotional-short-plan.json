@@ -652,7 +652,7 @@
           "targetSeconds": 55,
           "title": "How to Fact-Check Wildlife Videos Before You Publish",
           "primaryKeyword": "how to fact-check wildlife videos",
-          "script": "Advertisement. This product is sold through my own Selar business; purchases generate revenue for my business. Before you turn a wildlife clip into a YouTube story, check what it actually proves. First, write down the exact claim: species, location, date and behaviour. Then separate what you can see from what the caption says. Second, trace the clip to its earliest available source. A reverse-image search can help find earlier copies, but it does not prove the story is true. Compare the claim with a wildlife agency, museum, university or peer-reviewed source. Third, check continuity: do the animal, background and objects remain consistent across the footage? If evidence is incomplete, don't guess. Remove the claim or explain the uncertainty. Your narration should never sound more certain than your evidence. The Complete YouTube Wildlife Creator's Vault is linked below as a planning resource.",
+          "script": "Advertisement. This product is sold through my own Selar business; purchases generate revenue for my business. Before using a wildlife clip, write down the exact claim: species, location, date and behaviour. Separate what the footage shows from what its caption says. Next, trace the clip to the earliest source you can find. Reverse-image search can reveal earlier copies, but it cannot prove a story is true. Compare the claim with a wildlife agency, museum, university or peer-reviewed source. Then check continuity: do the animal, background and objects remain consistent? If the evidence is incomplete, remove the claim or explain the uncertainty. Never guess. Your narration should be no more certain than your evidence. The Complete YouTube Wildlife Creator's Vault is linked below as a planning resource.",
           "productId": "wildlife-creators-vault",
           "productUrl": "https://selar.com/0u19v8u99l",
           "description": "ADVERTISEMENT\nThis product is sold through my own Selar business; purchases generate revenue for my business.\n\nHow to fact-check wildlife videos before writing a YouTube title or narration: identify the exact claim, trace the earliest available source, compare it with reliable wildlife or scientific references, and preserve uncertainty when evidence is incomplete.\n\nCreator resource: Complete YouTube Wildlife Creator's Vault – Premium Combo PDF\nhttps://selar.com/0u19v8u99l\n\nA planning resource does not replace independent fact-checking or footage-rights clearance.",
@@ -673,46 +673,46 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-28T09:11:00+02:00",
-            "note": "Qualitative search-intent evidence only. On 28 November 2026, exact and related searches for “how to fact-check wildlife videos”, “how to verify animal videos” and “wildlife misinformation fact check” surfaced practical guidance on tracing original sources, reverse-image search, checking context and understanding metadata limits, alongside wildlife-specific fact-check examples. This supports the creator problem addressed by the Short but does not establish query volume or ranking opportunity. No measured global search volume, competition score, YouTube autocomplete count or trend metric was available.",
+            "researchedAt": "2026-12-01T09:34:33+02:00",
+            "note": "Qualitative search-intent evidence refreshed 1 December 2026. Indexed editorial and animal-welfare sources address the audience problem of checking whether captions, species, locations and described behaviour are supported by footage and reliable evidence. No measured global search volume, competition score, autocomplete count or trend metric was available.",
             "sources": [
               {
-                "title": "How to verify images and videos — UK Parliament House of Commons Library",
-                "url": "https://commonslibrary.parliament.uk/research-briefings/CBP-10816/",
-                "whyRelevant": "Published 5 May 2026; explains tracing the original publisher, reverse-image searching, checking context and treating metadata cautiously."
+                "title": "Recording the Natural World — Editorial Policy Guidance Note",
+                "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/natural-world.pdf",
+                "whyRelevant": "Sets an accuracy standard for natural-history pictures and commentary and warns against misleading sequences."
               },
               {
-                "title": "Fact-check — animal videos online: cute but often fake",
-                "url": "https://www.srf.ch/news/srf-faktenchecks/faktencheck-tiervideos-im-internet-herzig-aber-oft-fake-drei-beispiele",
-                "whyRelevant": "Wildlife-specific examples show why plausibility, species consistency, visual continuity and the earliest available source matter."
+                "title": "How fake animal rescue videos have become a new frontier for animal abuse — National Geographic",
+                "url": "https://www.nationalgeographic.com/animals/article/how-fake-animal-rescue-videos-have-become-a-new-frontier-for-animal-abuse",
+                "whyRelevant": "Documents staged wildlife videos and misleading claims about animal behaviour."
               },
               {
-                "title": "Is That Real? A Guide to Identifying Fake Wildlife Videos Created with Generative AI — Maryland Department of Natural Resources",
-                "url": "https://news.maryland.gov/dnr/2026/04/27/is-that-real-a-guide-to-identifying-fake-wildlife-videos-created-with-generative-ai/",
-                "whyRelevant": "Wildlife-specific guidance recommends source checks, reverse-image searches, date/context checks and trusted expert references."
+                "title": "SMACC Spotlight Report — Fake Rescue",
+                "url": "https://welttierschutz.org/wp-content/uploads/2024/09/SMACC-SPOTLIGHT-REPORT-Fake-Rescue-ENGLISH-CENSORED.pdf",
+                "whyRelevant": "Describes staged encounters and indicators that wildlife footage may misrepresent natural behaviour."
               }
             ]
           },
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-28T09:11:00+02:00",
-            "note": "Qualitative search-intent evidence only. On 28 November 2026, exact and related searches for “how to fact-check wildlife videos”, “how to verify animal videos” and “wildlife misinformation fact check” surfaced practical guidance on tracing original sources, reverse-image search, checking context and understanding metadata limits, alongside wildlife-specific fact-check examples. This supports the creator problem addressed by the Short but does not establish query volume or ranking opportunity. No measured global search volume, competition score, YouTube autocomplete count or trend metric was available.",
+            "researchedAt": "2026-12-01T09:34:33+02:00",
+            "note": "Qualitative search-intent evidence refreshed 1 December 2026. Indexed editorial and animal-welfare sources address the audience problem of checking whether captions, species, locations and described behaviour are supported by footage and reliable evidence. No measured global search volume, competition score, autocomplete count or trend metric was available.",
             "sources": [
               {
-                "title": "How to verify images and videos — UK Parliament House of Commons Library",
-                "url": "https://commonslibrary.parliament.uk/research-briefings/CBP-10816/",
-                "whyRelevant": "Published 5 May 2026; explains tracing the original publisher, reverse-image searching, checking context and treating metadata cautiously."
+                "title": "Recording the Natural World — Editorial Policy Guidance Note",
+                "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/natural-world.pdf",
+                "whyRelevant": "Sets an accuracy standard for natural-history pictures and commentary and warns against misleading sequences."
               },
               {
-                "title": "Fact-check — animal videos online: cute but often fake",
-                "url": "https://www.srf.ch/news/srf-faktenchecks/faktencheck-tiervideos-im-internet-herzig-aber-oft-fake-drei-beispiele",
-                "whyRelevant": "Wildlife-specific examples show why plausibility, species consistency, visual continuity and the earliest available source matter."
+                "title": "How fake animal rescue videos have become a new frontier for animal abuse — National Geographic",
+                "url": "https://www.nationalgeographic.com/animals/article/how-fake-animal-rescue-videos-have-become-a-new-frontier-for-animal-abuse",
+                "whyRelevant": "Documents staged wildlife videos and misleading claims about animal behaviour."
               },
               {
-                "title": "Is That Real? A Guide to Identifying Fake Wildlife Videos Created with Generative AI — Maryland Department of Natural Resources",
-                "url": "https://news.maryland.gov/dnr/2026/04/27/is-that-real-a-guide-to-identifying-fake-wildlife-videos-created-with-generative-ai/",
-                "whyRelevant": "Wildlife-specific guidance recommends source checks, reverse-image searches, date/context checks and trusted expert references."
+                "title": "SMACC Spotlight Report — Fake Rescue",
+                "url": "https://welttierschutz.org/wp-content/uploads/2024/09/SMACC-SPOTLIGHT-REPORT-Fake-Rescue-ENGLISH-CENSORED.pdf",
+                "whyRelevant": "Describes staged encounters and indicators that wildlife footage may misrepresent natural behaviour."
               }
             ]
           },
@@ -767,7 +767,8 @@
             "Keep the item private and draft-only; no upload or scheduling is authorized.",
             "Before any future schedule, inspect complete SonicVhibez history and destination queue and calculate every gap as at least 72 full hours in Africa/Johannesburg."
           ],
-          "visibility": "private"
+          "visibility": "private",
+          "researchDocument": "content/SEO-001-research-2026-12-01.md"
         },
         {
           "id": "sonicvhibez-short-010-wildlife-shot-list",
@@ -800,46 +801,46 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-28T09:11:00+02:00",
-            "note": "Qualitative search-intent evidence only. On 28 November 2026, exact and related searches for “wildlife documentary shot list”, “wildlife filmmaking shot list wide medium close up” and “ethical wildlife filming” surfaced practical guidance on wide, medium and close/detail framing, camera angles and respectful distance. This supports the creator problem addressed by the Short but does not establish query volume or ranking opportunity. No measured global search volume, competition score, YouTube autocomplete count or trend metric was available.",
+            "researchedAt": "2026-12-01T09:34:33+02:00",
+            "note": "Qualitative search-intent evidence refreshed 1 December 2026. Current indexed wildlife-filmmaking guides discuss pre-planned establishing, medium/context and detail shots, B-roll and coherent visual sequencing. This supports the practical shot-list problem but does not measure demand. No measured global search volume, competition score, autocomplete count or trend metric was available.",
             "sources": [
               {
-                "title": "Nature documentary camera techniques — NSW Department of Education",
-                "url": "https://assets.schools.nsw.gov.au/content/dam/doe/sws/schools/f/fieldofmar-e/nature_documentary_camera_techniques.pdf",
-                "whyRelevant": "Defines wide, medium and close shot sizes and camera angles in a nature-documentary teaching resource."
-              },
-              {
-                "title": "Audubon's Guide to Ethical Bird Photography and Videography",
-                "url": "https://www.audubon.org/photography/awards/audubons-guide-ethical-bird-photography-and-videography",
-                "whyRelevant": "Prioritizes animal welfare, telephoto distance and avoiding disturbance while filming natural behaviour."
+                "title": "How to get the best shots for your wildlife documentary — Africa Media",
+                "url": "https://africa-media.org/careers/how-to-get-the-best-shots-for-your-wildlife-documentary/",
+                "whyRelevant": "Discusses subject research, stable camera support and varied B-roll for wildlife documentaries."
               },
               {
                 "title": "Types of shots in wildlife video — Concolor Media",
                 "url": "https://www.concolormedia.com/en/blog/types-of-shots-wildlife-video/",
-                "whyRelevant": "Explains shot-size variety and visual continuity when cutting wildlife footage into a coherent sequence."
+                "whyRelevant": "Explains shot-size variation, camera-angle continuity and sequencing wildlife footage."
+              },
+              {
+                "title": "How to Film a Wildlife Documentary on Your Safari in Tanzania — KiliSherpas",
+                "url": "https://www.kilisherpas.com/blogs/how-to-film-a-wildlife-documentary-on-your-safari-in-tanzania",
+                "whyRelevant": "Provides a practical establishing, medium and close-up shot-list structure."
               }
             ]
           },
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-28T09:11:00+02:00",
-            "note": "Qualitative search-intent evidence only. On 28 November 2026, exact and related searches for “wildlife documentary shot list”, “wildlife filmmaking shot list wide medium close up” and “ethical wildlife filming” surfaced practical guidance on wide, medium and close/detail framing, camera angles and respectful distance. This supports the creator problem addressed by the Short but does not establish query volume or ranking opportunity. No measured global search volume, competition score, YouTube autocomplete count or trend metric was available.",
+            "researchedAt": "2026-12-01T09:34:33+02:00",
+            "note": "Qualitative search-intent evidence refreshed 1 December 2026. Current indexed wildlife-filmmaking guides discuss pre-planned establishing, medium/context and detail shots, B-roll and coherent visual sequencing. This supports the practical shot-list problem but does not measure demand. No measured global search volume, competition score, autocomplete count or trend metric was available.",
             "sources": [
               {
-                "title": "Nature documentary camera techniques — NSW Department of Education",
-                "url": "https://assets.schools.nsw.gov.au/content/dam/doe/sws/schools/f/fieldofmar-e/nature_documentary_camera_techniques.pdf",
-                "whyRelevant": "Defines wide, medium and close shot sizes and camera angles in a nature-documentary teaching resource."
-              },
-              {
-                "title": "Audubon's Guide to Ethical Bird Photography and Videography",
-                "url": "https://www.audubon.org/photography/awards/audubons-guide-ethical-bird-photography-and-videography",
-                "whyRelevant": "Prioritizes animal welfare, telephoto distance and avoiding disturbance while filming natural behaviour."
+                "title": "How to get the best shots for your wildlife documentary — Africa Media",
+                "url": "https://africa-media.org/careers/how-to-get-the-best-shots-for-your-wildlife-documentary/",
+                "whyRelevant": "Discusses subject research, stable camera support and varied B-roll for wildlife documentaries."
               },
               {
                 "title": "Types of shots in wildlife video — Concolor Media",
                 "url": "https://www.concolormedia.com/en/blog/types-of-shots-wildlife-video/",
-                "whyRelevant": "Explains shot-size variety and visual continuity when cutting wildlife footage into a coherent sequence."
+                "whyRelevant": "Explains shot-size variation, camera-angle continuity and sequencing wildlife footage."
+              },
+              {
+                "title": "How to Film a Wildlife Documentary on Your Safari in Tanzania — KiliSherpas",
+                "url": "https://www.kilisherpas.com/blogs/how-to-film-a-wildlife-documentary-on-your-safari-in-tanzania",
+                "whyRelevant": "Provides a practical establishing, medium and close-up shot-list structure."
               }
             ]
           },
@@ -888,7 +889,8 @@
             "Keep the item private and draft-only; no upload or scheduling is authorized.",
             "Before any future schedule, inspect complete SonicVhibez history and destination queue and calculate every gap as at least 72 full hours in Africa/Johannesburg."
           ],
-          "visibility": "private"
+          "visibility": "private",
+          "researchDocument": "content/SEO-001-research-2026-12-01.md"
         }
       ]
     },
