@@ -510,7 +510,7 @@ test("keyword evidence is fresh for active and future weeks while historical dra
     .some(error => /keyword evidence must be no more than 14 days old/.test(error)));
 
   const future = clone(checkedInPlan);
-  const futureItem = future.weeks.find(week => week.weekOf === "2026-11-23").items[0];
+  const futureItem = future.weeks.find(week => week.weekOf === "2026-11-30").items[0];
   futureItem.keywordEvidence.researchedAt =
     new Date(now.getTime() + 5 * 60 * 1000 + 1).toISOString();
   assert.ok(validatePlan(future, products, { now })
@@ -803,23 +803,23 @@ test("current search-intent evidence is mandatory, dated, sourced and fresh for 
   assert.deepEqual(validatePlan(valid, products, { now }), []);
 
   const missing = clone(valid);
-  delete missing.weeks.find(week => week.weekOf === "2026-11-23").items[0].currentIntentEvidence;
+  delete missing.weeks.find(week => week.weekOf === "2026-11-30").items[0].currentIntentEvidence;
   assert.ok(validatePlan(missing, products, { now }).some(error => /current search-intent evidence needs a valid research timestamp/.test(error)));
 
   const stale = clone(valid);
-  stale.weeks.find(week => week.weekOf === "2026-11-23").items[0].currentIntentEvidence.researchedAt = "2026-11-01T09:00:00+02:00";
+  stale.weeks.find(week => week.weekOf === "2026-11-30").items[0].currentIntentEvidence.researchedAt = "2026-11-01T09:00:00+02:00";
   assert.ok(validatePlan(stale, products, { now }).some(error => /current search-intent evidence must be no more than 14 days old/.test(error)));
 
   const future = clone(valid);
-  future.weeks.find(week => week.weekOf === "2026-11-23").items[0].currentIntentEvidence.researchedAt = new Date(now.getTime() + 5 * 60 * 1000 + 1).toISOString();
+  future.weeks.find(week => week.weekOf === "2026-11-30").items[0].currentIntentEvidence.researchedAt = new Date(now.getTime() + 5 * 60 * 1000 + 1).toISOString();
   assert.ok(validatePlan(future, products, { now }).some(error => /current search-intent evidence cannot be more than 5 minutes in the future/.test(error)));
 
   const insecure = clone(valid);
-  insecure.weeks.find(week => week.weekOf === "2026-11-23").items[0].currentIntentEvidence.sources[0].url = "http://example.com/ethics";
+  insecure.weeks.find(week => week.weekOf === "2026-11-30").items[0].currentIntentEvidence.sources[0].url = "http://example.com/ethics";
   assert.ok(validatePlan(insecure, products, { now }).some(error => /current search-intent evidence needs a qualitative no-volume caveat and dated HTTPS sources/.test(error)));
 
   const invented = clone(valid);
-  invented.weeks.find(week => week.weekOf === "2026-11-23").items[0].currentIntentEvidence.estimatedMonthlySearches = 900000;
+  invented.weeks.find(week => week.weekOf === "2026-11-30").items[0].currentIntentEvidence.estimatedMonthlySearches = 900000;
   assert.ok(validatePlan(invented, products, { now }).some(error => /do not invent volume or competition metrics/.test(error)));
 });
 
