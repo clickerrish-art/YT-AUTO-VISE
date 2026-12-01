@@ -122,7 +122,7 @@ test("API and dashboard acceptance statuses retain their exact evidence boundari
   const scheduler = byId("SCHED-001");
   assert.equal(scheduler.status, "NOT_TESTED");
   assert.equal(scheduler.currentHeadEvidenceSha, liveHeadSha);
-  assert.match(scheduler.currentHeadEvidenceNote, /owner attestation for manual\/local\/third-party attempts is stale/i);
+  assert.match(scheduler.currentHeadEvidenceNote, /Owner upload-attempt attestation is stale after 2026-11-18.*current destination schedule is not visible/i);
   assert.match(scheduler.nextAction, /fresh owner attestation/);
 
   const deployment = byId("DEPLOY-001");
