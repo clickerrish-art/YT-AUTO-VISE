@@ -3332,7 +3332,7 @@
       "lastVerifiedStatus": "BLOCKED",
       "currentHeadStatus": "BLOCKED",
       "currentHeadEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
-      "currentHeadEvidenceNote": "BLOCKED — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passed 1,159 Node and 113 Python tests. Source-derived API matrix remains 50 routes: 41/50 PASS, 0/50 NOT_TESTED, 9/50 BLOCKED; 50/50 protected API routes pass missing/invalid-auth negative checks. Nine routes still require owner/provider prerequisites, including renewed Meta authorization and exact one-shot private-upload authorization. No live provider acceptance is inferred.",
+      "currentHeadEvidenceNote": "BLOCKED — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passed 1,159 Node and 113 Python tests. Source-derived API matrix remains 50 routes: 41/50 PASS, 0/50 NOT_TESTED, 9/50 BLOCKED by owner/provider prerequisites; 50/50 protected API routes pass missing/invalid-auth negative checks. Nine routes still require owner/provider prerequisites, including renewed Meta authorization and exact one-shot private-upload authorization. No live provider acceptance is inferred.",
       "currentHeadEvidenceUpdatedAt": "2026-11-29T08:03:19Z",
       "latestImplementationSha": "603722e352c787f118256a3400603842a41c041f",
       "mockedProviderDraftIntegrationStatus": "PASS",
