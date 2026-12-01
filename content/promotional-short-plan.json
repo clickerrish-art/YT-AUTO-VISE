@@ -1162,10 +1162,10 @@
           "targetSeconds": 55,
           "title": "YouTube Shorts Analytics: 3 Metrics to Review Weekly",
           "primaryKeyword": "YouTube Shorts analytics",
-          "script": "[INTERNAL HOLD — NOT SPOKEN.] YouTube Shorts analytics are easier to use when you review three questions, not one view count. First, did viewers choose to watch? Compare viewed-versus-swiped-away where available, and check whether the opening matches the title and first frame. Second, check the stayed to watch metric and retention curve; identify where viewers leave and inspect what happens on screen. Review average view duration too. Third, track engaged views, subscribers gained, returning viewers and relevant link clicks to assess channel impact. Compare similar topics and time windows before drawing conclusions. One Short is not a trend, and views alone do not prove sales or growth. The YouTube Success Blueprint 90-Day Creator System is linked below as a resource to review. Use your results to choose one small test for the next upload.",
+          "script": "[INTERNAL HOLD — NOT SPOKEN.] YouTube Shorts analytics are more useful when you ask three questions, not just count views. First, did people choose to watch? Compare Shown in feed with Stayed to watch (also called viewed versus swiped away) to assess the opening. Second, did they keep watching? Review engaged views, average view duration and the retention curve; note where viewers leave. Third, did the Short lead to a useful next step? Check subscribers gained and returning viewers, comparing similar topics over the same time window. Since views now count when playback starts, public views alone do not prove engagement. The YouTube Success Blueprint 90-Day Creator System is listed below as a resource. Choose one small test for your next upload.",
           "productId": "youtube-success-blueprint-90-day",
           "productUrl": "https://selar.com/91j893378q",
-          "description": "YouTube Shorts analytics: review stayed to watch, engaged views, average view duration and subscribers gained. Compare the results with your own recent Shorts before changing one thing.\n\nDISCLOSURE HOLD — proposed wording, not approved for this product. Do not publish or schedule.\nProposed wording, not approved: “This product is sold through my own Selar business; purchases generate revenue for my business.”\n\nResource: The YouTube Success Blueprint 90-Day Creator System\nhttps://selar.com/91j893378q\n\nSeller: Click 47 — last verified 2026-11-09; recheck the exact listing before release.",
+          "description": "YouTube Shorts analytics: review Shown in feed, Stayed to watch, engaged views, average view duration and subscribers gained. Compare similar Shorts across the same time window; public views alone do not prove engagement.\n\nDISCLOSURE HOLD — proposed wording, not approved for this product. Do not publish or schedule.\nProposed wording, not approved: “This product is sold through my own Selar business; purchases generate revenue for my business.”\n\nResource: The YouTube Success Blueprint 90-Day Creator System\nhttps://selar.com/91j893378q\n\nSeller: Click 47 — last verified in the repository listing recheck dated 21 November 2026. The live Selar page could not be fetched on 1 December 2026; recheck the exact listing and seller before release.",
           "keywordPhrases": [
             {
               "phrase": "YouTube Shorts analytics"
@@ -1174,56 +1174,74 @@
               "phrase": "how to read YouTube Shorts analytics"
             },
             {
-              "phrase": "YouTube Shorts metrics"
+              "phrase": "YouTube Studio Shorts metrics"
             },
             {
-              "phrase": "stayed to watch metric"
+              "phrase": "Shown in feed and Stayed to watch"
             },
             {
-              "phrase": "YouTube Studio Shorts analytics"
+              "phrase": "viewed vs swiped away on Shorts"
             },
             {
               "phrase": "engaged views and average view duration"
+            },
+            {
+              "phrase": "YouTube Shorts retention curve"
             }
           ],
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-17T08:10:35.317Z",
-            "note": "Qualitative search-intent evidence only; official YouTube Help and a recent beginner guide support the informational need around Shorts discovery, engagement and retention. No measured search volume, competition score or growth metric was available or claimed.",
+            "researchedAt": "2026-12-01T10:04:20+02:00",
+            "note": "Qualitative search-intent evidence only. Fresh global search results surfaced the exact informational query YouTube Shorts analytics and closely related phrases about Shown in feed, Stayed to watch/viewed versus swiped away, engaged views, average view duration and reading retention. Official YouTube Help confirms that since 24 August 2026 public views count when playback starts, while engaged Shorts views remain relevant to YPP earnings and eligibility. No measured search volume, autocomplete count, competition score or trend series was available; no volume or ranking claim is made.",
             "sources": [
               {
                 "title": "Understand your YouTube content performance — YouTube Help",
                 "url": "https://support.google.com/youtube/answer/12220281",
-                "whyRelevant": "Official YouTube Help directly lists Shorts metrics, how viewers find Shorts and how viewers engaged, including stayed to watch and average view duration. Accessed 21 November 2026."
+                "whyRelevant": "Official guidance describes the Content tab and the 24 August 2026 view-count change; it distinguishes broad view counting from engaged Shorts views used for YPP earnings and eligibility."
               },
               {
-                "title": "Get started with YouTube Insights — YouTube Help",
-                "url": "https://support.google.com/youtube/answer/9002587",
-                "whyRelevant": "Official guidance explains the Analytics overview, reach, engagement, audience-retention and audience reports. Accessed 21 November 2026."
+                "title": "YouTube Shorts analytics: viewed vs swiped away, explained — RipClip",
+                "url": "https://ripclip.org/youtube-shorts-analytics-explained",
+                "whyRelevant": "Updated 21 November 2026; explains Shown in feed, Stayed to watch, engaged views, average view duration and where these appear in YouTube Studio."
               },
               {
-                "title": "YouTube Analytics for beginners: the 5 numbers to read first",
-                "url": "https://videxa.in/blog/youtube-analytics-for-beginners",
-                "whyRelevant": "Updated 29 October 2026; the title and article structure show recent beginner-oriented search language around reading YouTube metrics. This is qualitative evidence, not measured volume. Accessed 21 November 2026."
+                "title": "YouTube Shorts Performance Analysis: How to Read Your Analytics and Grow — InstaTrackr",
+                "url": "https://instatrackr.com/youtube-shorts-performance-analysis/",
+                "whyRelevant": "Published 22 November 2026; recent beginner-focused explanation of reading Shorts metrics in sequence, including Stayed to watch, engaged views, average view duration and subscribers gained."
+              },
+              {
+                "title": "YouTube Shorts Analytics: 8 Metrics That Matter in 2026 — Faceless.so",
+                "url": "https://faceless.so/blog/youtube-shorts-analytics-8-metrics-to-track-1",
+                "whyRelevant": "Recent 2026 guide uses current Shorts terminology and explains how the opening, retention and subsequent viewer actions answer different diagnostic questions."
               }
             ]
           },
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-17T08:10:35.317Z",
-            "note": "Qualitative search-intent evidence only; current official YouTube Help results describe Shorts metrics, discovery and engagement, while a recent beginner guide uses the same beginner-analytics query language. No measured search volume, competition or growth metric was available or claimed.",
+            "researchedAt": "2026-12-01T10:04:20+02:00",
+            "note": "Qualitative search-intent evidence only. Fresh global search results surfaced the exact informational query YouTube Shorts analytics and closely related phrases about Shown in feed, Stayed to watch/viewed versus swiped away, engaged views, average view duration and reading retention. Official YouTube Help confirms that since 24 August 2026 public views count when playback starts, while engaged Shorts views remain relevant to YPP earnings and eligibility. No measured search volume, autocomplete count, competition score or trend series was available; no volume or ranking claim is made.",
             "sources": [
               {
                 "title": "Understand your YouTube content performance — YouTube Help",
                 "url": "https://support.google.com/youtube/answer/12220281",
-                "whyRelevant": "Official Shorts analytics definitions match the lesson's three metrics. Accessed 21 November 2026."
+                "whyRelevant": "Official guidance describes the Content tab and the 24 August 2026 view-count change; it distinguishes broad view counting from engaged Shorts views used for YPP earnings and eligibility."
               },
               {
-                "title": "YouTube Analytics for beginners: the 5 numbers to read first",
-                "url": "https://videxa.in/blog/youtube-analytics-for-beginners",
-                "whyRelevant": "Recent beginner-focused guide corroborates the query wording and beginner audience need. Accessed 21 November 2026."
+                "title": "YouTube Shorts analytics: viewed vs swiped away, explained — RipClip",
+                "url": "https://ripclip.org/youtube-shorts-analytics-explained",
+                "whyRelevant": "Updated 21 November 2026; explains Shown in feed, Stayed to watch, engaged views, average view duration and where these appear in YouTube Studio."
+              },
+              {
+                "title": "YouTube Shorts Performance Analysis: How to Read Your Analytics and Grow — InstaTrackr",
+                "url": "https://instatrackr.com/youtube-shorts-performance-analysis/",
+                "whyRelevant": "Published 22 November 2026; recent beginner-focused explanation of reading Shorts metrics in sequence, including Stayed to watch, engaged views, average view duration and subscribers gained."
+              },
+              {
+                "title": "YouTube Shorts Analytics: 8 Metrics That Matter in 2026 — Faceless.so",
+                "url": "https://faceless.so/blog/youtube-shorts-analytics-8-metrics-to-track-1",
+                "whyRelevant": "Recent 2026 guide uses current Shorts terminology and explains how the opening, retention and subsequent viewer actions answer different diagnostic questions."
               }
             ]
           },
@@ -1234,7 +1252,7 @@
             "#ContentStrategy",
             "#CreatorEducation"
           ],
-          "thumbnailDirection": "Vertical dashboard-style illustration with three clean metric labels: STAYED TO WATCH, AVERAGE VIEW DURATION, SUBSCRIBERS. Headline: “3 SHORTS METRICS”. Use no fabricated channel numbers or fake performance screenshots.",
+          "thumbnailDirection": "Use a genuine creator-captured frame from the actual production with three clear text labels: SHOWN IN FEED / STAYED TO WATCH / ENGAGED VIEWS. Do not use an illustration, mock dashboard, fabricated analytics screenshot or invented performance numbers. If no genuine frame exists, leave the thumbnail unrendered.",
           "disclosure": {
             "status": "HOLD",
             "relationshipStatus": "OWNER_CONFIRMED_DIRECT_SALES",
@@ -1242,8 +1260,8 @@
             "holdText": "Mapped in prior product records to THE YOUTUBE SUCCESS BLUEPRINT™ Build, Grow & Monetize a YouTube Channel With a Proven 90-Day Creator System (91j893378q). Prior records do not contain verified current product-page details, approved claims or exact viewer-facing direct-sales disclosure for this product. Recheck the live listing and claims, then obtain owner-approved exact wording. Keep HOLD; do not publish."
           },
           "productionChecklist": [
-            "Verify the current YouTube Studio definitions of stayed to watch, engaged views, average view duration and subscribers gained before final editing.",
-            "Use only authorized SonicVhibez analytics; if showing sample UI, label it clearly as illustrative and use no invented performance figures.",
+            "Recheck current YouTube Studio definitions for Shown in feed, Stayed to watch, engaged views and average view duration. Explain that since 24 August 2026 public views count when playback starts, while engaged Shorts views remain a separate measure; do not equate public views with engagement or earnings.",
+            "Use only authorized SonicVhibez analytics. Do not fabricate channel numbers or create a mock analytics dashboard; if a genuine screenshot is ever used, remove private account details and verify permission.",
             "Keep the lesson specific to Shorts; do not substitute long-form thumbnail CTR for Shorts engagement metrics.",
             "Record a natural voice track and confirm the final runtime is 50–60 seconds.",
             "Synchronize captions to the final voice track and keep key metric labels readable in vertical safe areas.",
