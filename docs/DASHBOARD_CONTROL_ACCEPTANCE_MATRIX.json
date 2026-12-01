@@ -19640,10 +19640,10 @@
   },
   "refreshedAt": "2026-11-28T09:38:59+02:00",
   "latestHeadVerification": {
-    "sourceTestSha": "5cbaf3a44a617fb5fa7d8c92855ec4b18265a9ef",
+    "sourceTestSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
     "browserRunId": 46120971312,
     "browserRun": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/46120971312",
-    "browserEvidenceSha": "5cbaf3a44a617fb5fa7d8c92855ec4b18265a9ef",
+    "browserEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
     "browserJourneys": {
       "passed": 41,
       "total": 41,
@@ -19661,7 +19661,7 @@
     "pythonTests": 113,
     "pythonFailed": 0,
     "pythonSkipped": 0,
-    "pythonEvidenceSha": "5cbaf3a44a617fb5fa7d8c92855ec4b18265a9ef",
+    "pythonEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
     "pythonRunId": 46120971281,
     "pythonRun": "https://github.com/clickerrish-art/YT-AUTO-VISE/actions/runs/46120971281",
     "npmAuditVulnerabilities": 0,
