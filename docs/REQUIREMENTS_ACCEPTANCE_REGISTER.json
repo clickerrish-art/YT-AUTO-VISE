@@ -253,7 +253,7 @@
       "lastVerifiedStatus": "PASS",
       "currentHeadStatus": "PASS",
       "currentHeadEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
-      "currentHeadEvidenceNote": "PASS — exact HEAD a7e9bd136639fb5af1bb63314dded82318eba83a: isolated baseline run 46240117618 completed both exact-SHA baselines with exit code 0. Main 3795519ccbf58fd02d74458624b58dd2e44a88c0: 54 Node and 8 Python tests; candidate a7e9bd136639fb5af1bb63314dded82318eba83a: 1,159 Node and 113 Python tests; zero failures and zero skips. Automation run 46240117472 also passed locked install, npm audit (0 vulnerabilities), FFmpeg/ffprobe, explicit zero-skip enforcement, metadata and syntax checks. No external/provider/owner/production acceptance is promoted.",
+      "currentHeadEvidenceNote": "PASS — exact HEAD a7e9bd136639fb5af1bb63314dded82318eba83a: 1,159 Node tests passed across 194 files, 0 failed and 0 skipped; 113 Python tests passed with 0 failures/skips. Locked install, npm audit (0 vulnerabilities), FFmpeg/ffprobe, metadata and syntax checks passed.",
       "currentHeadEvidenceUpdatedAt": "2026-11-29T08:03:19Z",
       "sourceTestEvidenceRefresh": {
         "sourceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
@@ -2072,7 +2072,7 @@
       "lastVerifiedStatus": "PASS",
       "currentHeadStatus": "PASS",
       "currentHeadEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
-      "currentHeadEvidenceNote": "PASS — exact HEAD a7e9bd136639fb5af1bb63314dded82318eba83a: automation run 46240117472 installed and verified FFmpeg/ffprobe before Node integration tests; candidate baseline 46240117618 completed full Node/Python suites with zero failures/skips. Pinned installer N-129000-g64f6bcffaf-20261117.",
+      "currentHeadEvidenceNote": "PASS — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a installed and verified FFmpeg and ffprobe before Node tests; renderer integration tests used the pinned installer N-129000-g64f6bcffaf-20261117.",
       "currentHeadEvidenceUpdatedAt": "2026-11-29T08:03:19Z",
       "sourceTestEvidenceRefresh": {
         "sourceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
@@ -3332,7 +3332,7 @@
       "lastVerifiedStatus": "BLOCKED",
       "currentHeadStatus": "BLOCKED",
       "currentHeadEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
-      "currentHeadEvidenceNote": "BLOCKED — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passed 1,159 Node and 113 Python candidate tests. Source-derived API matrix remains 50 routes: 41/50 PASS, 0/50 NOT_TESTED, 9/50 BLOCKED; 50/50 missing/invalid-auth negative checks pass. Nine routes still require owner/provider prerequisites, including renewed Meta authorization and exact one-shot private-upload authorization. No live provider acceptance is inferred.",
+      "currentHeadEvidenceNote": "BLOCKED — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passed 1,159 Node and 113 Python tests. Source-derived API matrix remains 50 routes: 41/50 PASS, 0/50 NOT_TESTED, 9/50 BLOCKED; 50/50 protected API routes pass missing/invalid-auth negative checks. Nine routes still require owner/provider prerequisites, including renewed Meta authorization and exact one-shot private-upload authorization. No live provider acceptance is inferred.",
       "currentHeadEvidenceUpdatedAt": "2026-11-29T08:03:19Z",
       "latestImplementationSha": "603722e352c787f118256a3400603842a41c041f",
       "mockedProviderDraftIntegrationStatus": "PASS",
@@ -3648,7 +3648,7 @@
       "lastVerifiedStatus": "NOT_TESTED",
       "currentHeadStatus": "NOT_TESTED",
       "currentHeadEvidenceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
-      "currentHeadEvidenceNote": "NOT_TESTED — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passes persisted HTTP 409 preflight-cooldown-across-restart and fail-stop-on-persistence-failure regression coverage. Live production Worker dispatch remains NOT_TESTED; the staging smoke was read-only and no production dispatch was attempted.",
+      "currentHeadEvidenceNote": "NOT_TESTED — exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passes persisted HTTP 409 preflight cooldown across restart and fail-stop behaviour on persistence failure. Live production Worker dispatch remains NOT_TESTED; the staging smoke was read-only and no production dispatch was attempted.",
       "currentHeadEvidenceUpdatedAt": "2026-11-29T08:03:19Z",
       "sourceTestEvidenceRefresh": {
         "sourceSha": "a7e9bd136639fb5af1bb63314dded82318eba83a",
@@ -6678,6 +6678,6 @@
       "providerDraftAndAutoPublishState": "UNVERIFIED"
     },
     "mainBranchProtectionEnabled": false,
-    "note": "Latest exact-head test/quality checkpoint: Node/Python baselines, content, metadata, queue, browser, deployment-recovery and safety checks passed; separate production-readiness workflow remains a fail-closed HOLD with 35 blockers."
+    "note": "Exact source/test SHA a7e9bd136639fb5af1bb63314dded82318eba83a passed 1,159 Node tests across 194 files (1,159 passed, 0 failed, 0 skipped), 113 Python tests, npm audit with 0 vulnerabilities, FFmpeg/ffprobe, 41/41 Chromium journeys and the isolated main/candidate baseline."
   }
 }
