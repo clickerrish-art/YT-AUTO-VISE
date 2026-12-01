@@ -90,7 +90,7 @@ test("API and dashboard acceptance statuses retain their exact evidence boundari
   assert.match(api.nextAction, /owner-renewed Meta Page token.*exact one-shot authorization/i);
   assert.equal(register.latestExactCiCheckpoint.branchHead, liveHeadSha);
   assert.equal(register.latestExactCiCheckpoint.ci.automation.status, "PASS");
-  assert.equal(register.latestExactCiCheckpoint.ci.automation.nodeFailed, 6);
+  assert.equal(register.latestExactCiCheckpoint.ci.automation.nodeFailed, 0);
   assert.equal(register.latestExactCiCheckpoint.ci.dashboard.status, "PASS");
   assert.equal(register.latestFullPassingCiCheckpoint.ci.automation.nodeTests, 1159);
   assert.equal(register.latestFullPassingCiCheckpoint.ci.automation.nodeFailed, 0);
