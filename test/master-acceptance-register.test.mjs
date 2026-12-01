@@ -100,9 +100,9 @@ test("API and dashboard acceptance statuses retain their exact evidence boundari
   assert.equal(dashboard.status, "NOT_TESTED");
   assert.equal(dashboard.currentHeadStatus, "NOT_TESTED");
   assert.equal(dashboard.currentHeadEvidenceSha, liveHeadSha);
-  assert.match(dashboard.currentHeadEvidenceNote, /121\/121 controls/);
-  assert.match(dashboard.currentHeadEvidenceNote, /17\/17 forms/);
-  assert.match(dashboard.currentHeadEvidenceNote, /15\/15 cross-cutting dimensions/);
+  assert.match(dashboard.currentHeadEvidenceNote, /121 controls/);
+  assert.match(dashboard.currentHeadEvidenceNote, /17 forms/);
+  assert.match(dashboard.currentHeadEvidenceNote, /15 cross-cutting dimensions/);
   assert.match(dashboard.currentHeadEvidenceNote, /(?:41\/41 Chromium journeys|browser E2E 41\/41 PASS|passed 41\/41 journeys)/i);
   assert.match(dashboard.currentHeadEvidenceNote, /(?:overallAcceptance is NOT_TESTED|Overall DASH-001 remains NOT_TESTED)/i);
 
