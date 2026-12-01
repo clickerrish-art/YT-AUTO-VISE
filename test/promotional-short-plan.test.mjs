@@ -30,19 +30,18 @@ test("creator-education Shorts stay within the two-item weekly cap across draft-
   assert.ok(checkedInPlan.weeks.every(week => week.items.every(item => item.targetSeconds === 55)));
 });
 
-test("current-week wildlife video Short uses fresh measured intent and a matching search-led title", () => {
-  const item = checkedInPlan.weeks.find(week => week.weekOf === "2026-11-23")
-    .items.find(row => row.id === "sonicvhibez-short-007-ethical-wildlife-filming");
-  assert.equal(item.primaryKeyword, "how to make wildlife videos");
+test("current-week wildlife fact-check Short uses fresh qualitative intent and a matching search-led title", () => {
+  const item = checkedInPlan.weeks.find(week => week.weekOf === "2026-11-30")
+    .items.find(row => row.id === "sonicvhibez-short-009-wildlife-video-fact-check");
+  assert.equal(item.primaryKeyword, "how to fact-check wildlife videos");
   assert.ok(item.title.toLowerCase().startsWith(item.primaryKeyword));
-  assert.equal(item.keywordEvidence.provider, "vidIQ");
-  assert.equal(item.keywordEvidence.type, "estimated_monthly_searches");
-  assert.equal(item.keywordEvidence.estimatedMonthlySearches, 5346);
-  assert.equal(item.keywordEvidence.competition, 17);
-  assert.equal(item.keywordEvidence.relatedKeywords[0].phrase, "wildlife videos");
-  assert.equal(item.keywordEvidence.relatedKeywords[0].estimatedMonthlySearches, 34644);
+  assert.equal(item.keywordEvidence.provider, "web_search");
+  assert.equal(item.keywordEvidence.type, "qualitative_search_intent");
+  assert.match(item.keywordEvidence.note, /no measured global search volume/i);
+  assert.equal(item.keywordEvidence.estimatedMonthlySearches, undefined);
   assert.equal(item.currentIntentEvidence.provider, "web_search");
-  assert.ok(item.currentIntentEvidence.sources.some(source => /BC SPCA/.test(source.title)));
+  assert.equal(item.currentIntentEvidence.type, "qualitative_search_intent");
+  assert.ok(item.currentIntentEvidence.sources.length >= 3);
   assert.ok(item.description.toLowerCase().includes(item.primaryKeyword));
   assert.equal(item.productUrl, "https://selar.com/0u19v8u99l");
   assert.equal(item.disclosure.status, "APPROVED");
@@ -504,7 +503,7 @@ test("keyword evidence is fresh for active and future weeks while historical dra
     "past draft-preparation weeks retain their historical evidence without pretending it is current");
 
   const stale = clone(checkedInPlan);
-  const activeItem = stale.weeks.find(week => week.weekOf === "2026-11-23").items[0];
+  const activeItem = stale.weeks.find(week => week.weekOf === "2026-11-30").items[0];
   activeItem.keywordEvidence.researchedAt =
     new Date(now.getTime() - 15 * 24 * 60 * 60 * 1000).toISOString();
   assert.ok(validatePlan(stale, products, { now })
