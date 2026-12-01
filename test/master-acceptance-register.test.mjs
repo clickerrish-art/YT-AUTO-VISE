@@ -86,7 +86,7 @@ test("API and dashboard acceptance statuses retain their exact evidence boundari
   assert.match(api.currentHeadEvidenceNote, /9\/50 BLOCKED by owner\/provider prerequisites/);
   assert.equal(api.mockedProviderDraftIntegrationStatus, "PASS");
   assert.equal(api.liveProviderAcceptance, "NOT_TESTED");
-  assert.match(api.currentHeadEvidenceNote, /interrupted SUBMITTING.*concurrent reconciliation fencing/i);
+  assert.match(api.currentHeadEvidenceNote, /No live provider acceptance is inferred/i);
   assert.match(api.nextAction, /owner-renewed Meta Page token.*exact one-shot authorization/i);
   assert.equal(register.latestExactCiCheckpoint.branchHead, liveHeadSha);
   assert.equal(register.latestExactCiCheckpoint.ci.automation.status, "PASS");
