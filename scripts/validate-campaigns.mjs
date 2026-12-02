@@ -8,6 +8,8 @@ export const APPROVED_SELAR_URL = "https://selar.com/0u19v8u99l";
 export const SELAR_DIRECT_SALES_DISCLOSURE = "This product is sold through my own Selar business; purchases generate revenue for my business.";
 const allowedTypes = new Set(["selar_digital_product", "safari_affiliate", "affiliate"]);
 const allowedStatuses = new Set(["ACTIVE_FOR_DRAFTS_ONLY", "INACTIVE"]);
+const REQUIRED_CAMPAIGN_BRAND = "SonicVhibez";
+const REQUIRED_CAMPAIGN_PLATFORMS = ["youtube"];
 
 export function validateCampaigns(config) {
   const errors = [];
@@ -22,6 +24,10 @@ export function validateCampaigns(config) {
     ids.add(campaign.id);
     if (!allowedTypes.has(campaign.type)) errors.push("unsupported campaign type for " + campaign.id);
     if (!allowedStatuses.has(campaign.status)) errors.push("unsupported campaign status for " + campaign.id);
+    if (campaign.brand !== REQUIRED_CAMPAIGN_BRAND) errors.push("campaign brand must be exactly SonicVhibez for " + campaign.id);
+    if (!Array.isArray(campaign.platforms) || campaign.platforms.length !== 1 || campaign.platforms[0] !== "youtube") {
+      errors.push("campaign platforms must be exactly [youtube] for " + campaign.id);
+    }
     if (campaign.disclosureRequired !== true) errors.push("disclosure must be required for " + campaign.id);
     if (campaign.type === "selar_digital_product") {
       if (campaign.destinationUrl !== APPROVED_SELAR_URL) errors.push("Selar destination must exactly match the approved URL for " + campaign.id);
