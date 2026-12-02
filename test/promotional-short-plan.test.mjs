@@ -653,13 +653,15 @@ test("December 14 wildlife audio recording Short uses current qualitative intent
   assert.match(item.keywordEvidence.note, /no live global keyword-volume|no numerical volume/i);
   assert.equal(item.currentIntentEvidence.provider, "web_search");
   assert.equal(item.currentIntentEvidence.sources.length, 3);
+  assert.equal(item.currentIntentEvidence.researchedAt, "2026-12-02T09:39:54+02:00");
+  assert.ok(item.currentIntentEvidence.sources.some(source => source.url.includes("sound-recording-tips")));
   assert.equal(item.disclosure.status, "APPROVED");
   assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
   assert.ok(item.script.indexOf("Advertisement.") < item.script.indexOf(product.promotionGate.disclosure.text));
   assert.match(item.description, /^ADVERTISEMENT\n/);
   assert.match(item.description, /^ADVERTISEMENT$/m);
   assert.ok(item.description.includes(product.promotionGate.disclosure.text));
-  assert.equal(item.script.trim().split(/\s+/).filter(Boolean).length, 132);
+  assert.equal(item.script.trim().split(/\s+/).filter(Boolean).length, 127);
   assert.deepEqual(validatePlan(checkedInPlan, products), []);
 });
 
@@ -824,6 +826,55 @@ test("current search-intent evidence is mandatory, dated, sourced and fresh for 
 });
 
 
+test("every promotional draft checklist requires complete history, destination schedule, 72 full hours and no same-day pair", () => {
+  assert.deepEqual(validatePlan(checkedInPlan, products), []);
+  const unsafe = clone(checkedInPlan);
+  const item = unsafe.weeks[0].items[0];
+  item.productionChecklist = item.productionChecklist.filter(check =>
+    !check.includes("complete SonicVhibez published/private/unlisted history")
+  );
+  assert.ok(validatePlan(unsafe, products).some(error =>
+    /complete SonicVhibez history and destination-schedule inspection, at least 72 full elapsed hours, and no same Johannesburg calendar day/.test(error)
+  ));
+});
+
+test("2027-01-18 camera-settings and wildlife-location drafts are fresh, disclosed and strictly draft-only", () => {
+  const week = checkedInPlan.weeks.find(row => row.weekOf === "2027-01-18");
+  const product = products.find(row => row.id === "wildlife-creators-vault");
+  assert.ok(week);
+  assert.equal(week.items.length, 2);
+  const expected = new Map([
+    ["sonicvhibez-short-023-wildlife-video-camera-settings", "wildlife video camera settings"],
+    ["sonicvhibez-short-024-wildlife-photo-geotagging", "wildlife photo geotagging"]
+  ]);
+  for (const item of week.items) {
+    assert.equal(item.channel, "SonicVhibez");
+    assert.equal(item.status, "DRAFT_ONLY");
+    assert.equal(item.visibility, "private");
+    assert.equal(item.targetSeconds, 55);
+    assert.equal(item.productUrl, product.url);
+    assert.equal(item.disclosure.status, "APPROVED");
+    assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
+    assert.ok(item.script.indexOf("Advertisement.") < item.script.indexOf(product.promotionGate.disclosure.text));
+    assert.match(item.description, /^ADVERTISEMENT\\n/);
+    assert.ok(item.description.includes(item.primaryKeyword));
+    assert.ok(item.description.includes(product.promotionGate.disclosure.text));
+    assert.ok(item.title.toLowerCase().startsWith(item.primaryKeyword));
+    assert.equal(item.keywordEvidence.type, "qualitative_search_intent");
+    assert.equal(item.keywordEvidence.researchedAt, "2026-12-02T09:39:54+02:00");
+    assert.equal(item.keywordEvidence.sources.length, 3);
+    assert.match(item.keywordEvidence.note, /no measured global search volume/i);
+    const wordCount = item.script.trim().split(/\\s+/).filter(Boolean).length;
+    assert.ok(wordCount >= 90 && wordCount <= 150);
+    assert.ok(item.productionChecklist.includes(
+      "Before assigning any publication slot, independently inspect complete SonicVhibez published/private/unlisted history and the full destination schedule; calculate every actual/planned gap in Africa/Johannesburg, require at least 72 full elapsed hours, and reject any same-Africa/Johannesburg-calendar-day pair."
+    ));
+    assert.ok(expected.has(item.id));
+    assert.equal(item.primaryKeyword, expected.get(item.id));
+    assert.equal(item.autoPublish, undefined);
+  }
+  assert.deepEqual(validatePlan(checkedInPlan, products), []);
+});
 test("2026-12-28 creator-education drafts preserve product-specific disclosure and research gates", () => {
   const week = checkedInPlan.weeks.find(row => row.weekOf === "2026-12-28");
   assert.ok(week);
