@@ -20,6 +20,22 @@ test("Safari requires HTTPS preview but activation remains prohibited by project
   assert.deepEqual(validateCampaigns(preview.config), []);
 });
 
+test("campaign management refuses cross-brand or non-YouTube promotion before preview", () => {
+  const id = baseline.campaigns.find(c => c.type === "selar_digital_product").id;
+  const disclosureText = "This product is sold through my own Selar business; purchases generate revenue for my business.";
+  const wrongBrand = structuredClone(baseline);
+  wrongBrand.campaigns.find(c => c.id === id).brand = "Nature Frontiers";
+  assert.throws(() => manageCampaign(wrongBrand, {
+    campaignId: id, action: "preview", destinationUrl: "https://selar.com/0u19v8u99l", disclosureText
+  }, operator), /SonicVhibez YouTube only/);
+
+  const wrongPlatform = structuredClone(baseline);
+  wrongPlatform.campaigns.find(c => c.id === id).platforms = ["facebook", "instagram"];
+  assert.throws(() => manageCampaign(wrongPlatform, {
+    campaignId: id, action: "preview", destinationUrl: "https://selar.com/0u19v8u99l", disclosureText
+  }, operator), /SonicVhibez YouTube only/);
+});
+
 test("Safari deactivation clears pending destination and approval data", () => {
   const id = baseline.campaigns.find(c => c.type === "safari_affiliate").id;
   const preview = manageCampaign(baseline, { campaignId: id, action: "preview", destinationUrl: "https://example.com/stay", disclosureText: "I may earn a commission from eligible bookings." }, operator);
