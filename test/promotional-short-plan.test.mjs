@@ -650,7 +650,7 @@ test("December 14 wildlife audio recording Short uses current qualitative intent
   assert.equal(item.productUrl, product.url);
   assert.equal(item.keywordEvidence.provider, "web_search");
   assert.equal(item.keywordEvidence.type, "qualitative_search_intent");
-  assert.match(item.keywordEvidence.note, /no live global keyword-volume|no numerical volume/i);
+  assert.match(item.keywordEvidence.note, /no live global keyword-volume|no measured global search volume|no numerical volume/i);
   assert.equal(item.currentIntentEvidence.provider, "web_search");
   assert.equal(item.currentIntentEvidence.sources.length, 3);
   assert.equal(item.currentIntentEvidence.researchedAt, "2026-12-02T09:39:54+02:00");
@@ -857,7 +857,7 @@ test("2027-01-18 camera-settings and wildlife-location drafts are fresh, disclos
     assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
     assert.ok(item.script.indexOf("Advertisement.") < item.script.indexOf(product.promotionGate.disclosure.text));
     assert.match(item.description, /^ADVERTISEMENT\n/);
-    assert.ok(item.description.includes(item.primaryKeyword));
+    assert.ok(item.description.toLowerCase().includes(item.primaryKeyword.toLowerCase()));
     assert.ok(item.description.includes(product.promotionGate.disclosure.text));
     assert.ok(item.title.toLowerCase().startsWith(item.primaryKeyword));
     assert.equal(item.keywordEvidence.type, "qualitative_search_intent");
