@@ -446,6 +446,17 @@ export function validatePromotionalShortPlan(plan, products, options = {}) {
       if (!Array.isArray(item?.productionChecklist) || item.productionChecklist.length < 6
           || item.productionChecklist.some(check => typeof check !== "string" || !check.trim())) {
         errors.push(`${label}: productionChecklist must contain at least six actionable checks`);
+      }      if (Array.isArray(item?.productionChecklist)) {
+        const hasMandatorySpacingGate = item.productionChecklist.some(check =>
+          typeof check === "string"
+          && /complete SonicVhibez published\\/private\\/unlisted history/i.test(check)
+          && /full destination schedule/i.test(check)
+          && /at least 72 full elapsed hours/i.test(check)
+          && /same-Africa\\/Johannesburg-calendar-day/i.test(check)
+        );
+        if (!hasMandatorySpacingGate) {
+          errors.push(label + ": productionChecklist must require complete SonicVhibez history and destination-schedule inspection, at least 72 full elapsed hours, and no same Johannesburg calendar day");
+        }
       }
     }
   }
