@@ -27,6 +27,23 @@ test("campaign config preserves Selar and keeps Safari inactive", () => {
   assert.equal(affiliate.compensationType, "affiliate");
 });
 
+test("campaign records are bound exclusively to SonicVhibez YouTube", () => {
+  assert.ok(baseline.campaigns.every(c => c.brand === "SonicVhibez"));
+  assert.ok(baseline.campaigns.every(c => Array.isArray(c.platforms) && c.platforms.length === 1 && c.platforms[0] === "youtube"));
+
+  const wrongBrand = structuredClone(baseline);
+  wrongBrand.campaigns[0].brand = "Nature Frontiers";
+  assert.ok(validateCampaigns(wrongBrand).some(error => /campaign brand must be exactly SonicVhibez/i.test(error)));
+
+  const mixedNetworks = structuredClone(baseline);
+  mixedNetworks.campaigns[0].platforms = ["youtube", "facebook"];
+  assert.ok(validateCampaigns(mixedNetworks).some(error => /campaign platforms must be exactly \[youtube\]/i.test(error)));
+
+  const missingPlatform = structuredClone(baseline);
+  delete missingPlatform.campaigns[0].platforms;
+  assert.ok(validateCampaigns(missingPlatform).some(error => /campaign platforms must be exactly \[youtube\]/i.test(error)));
+});
+
 test("campaign validator rejects changed Selar URLs", () => {
   const bad = structuredClone(baseline);
   bad.campaigns.find(c => c.type === "selar_digital_product").destinationUrl = "https://example.com";
