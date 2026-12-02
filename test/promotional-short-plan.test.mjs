@@ -864,7 +864,7 @@ test("2027-01-18 camera-settings and wildlife-location drafts are fresh, disclos
     assert.equal(item.keywordEvidence.researchedAt, "2026-12-02T09:39:54+02:00");
     assert.equal(item.keywordEvidence.sources.length, 3);
     assert.match(item.keywordEvidence.note, /no measured global search volume/i);
-    const wordCount = item.script.trim().split(/\\s+/).filter(Boolean).length;
+    const wordCount = item.script.trim().split(/\s+/).filter(Boolean).length;
     assert.ok(wordCount >= 90 && wordCount <= 150);
     assert.ok(item.productionChecklist.includes(
       "Before assigning any publication slot, independently inspect complete SonicVhibez published/private/unlisted history and the full destination schedule; calculate every actual/planned gap in Africa/Johannesburg, require at least 72 full elapsed hours, and reject any same-Africa/Johannesburg-calendar-day pair."
