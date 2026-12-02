@@ -856,7 +856,7 @@ test("2027-01-18 camera-settings and wildlife-location drafts are fresh, disclos
     assert.equal(item.disclosure.status, "APPROVED");
     assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
     assert.ok(item.script.indexOf("Advertisement.") < item.script.indexOf(product.promotionGate.disclosure.text));
-    assert.match(item.description, /^ADVERTISEMENT\\n/);
+    assert.match(item.description, /^ADVERTISEMENT\n/);
     assert.ok(item.description.includes(item.primaryKeyword));
     assert.ok(item.description.includes(product.promotionGate.disclosure.text));
     assert.ok(item.title.toLowerCase().startsWith(item.primaryKeyword));
