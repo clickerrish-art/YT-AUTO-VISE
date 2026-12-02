@@ -19,6 +19,9 @@ export function manageCampaign(config, request, actor, now = new Date().toISOStr
   const campaign = campaigns.campaigns[index];
   const action = request.action;
   if (!["preview", "activate", "deactivate"].includes(action)) throw new Error("Unsupported campaign action");
+  if (campaign.brand !== "SonicVhibez" || !Array.isArray(campaign.platforms) || campaign.platforms.length !== 1 || campaign.platforms[0] !== "youtube") {
+    throw new Error("Campaign is not authorized for SonicVhibez YouTube only");
+  }
 
   if (action === "preview") {
     if (campaign.type === "selar_digital_product") {
