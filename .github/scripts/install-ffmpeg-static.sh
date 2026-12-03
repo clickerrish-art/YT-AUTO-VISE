@@ -5,11 +5,12 @@ set -euo pipefail
 : "${GITHUB_PATH:?GITHUB_PATH must be set by GitHub Actions}"
 : "${GITHUB_ENV:?GITHUB_ENV must be set by GitHub Actions}"
 
-# Pinned full renderer build for CI. The npm ffmpeg-static binary lacks the
-# drawtext filter required by thumbnail rendering. This GPL shared build is
-# ephemeral CI tooling only; it is not bundled into production.
-RELEASE_TAG="autobuild-2026-11-17-12-40"
-ASSET_NAME="ffmpeg-N-129000-g64f6bcffaf-linux64-gpl-shared.tar.xz"
+# Stable FFmpeg 9.1 full renderer build for CI. Daily autobuild tags are retained
+# for only 14 days, so pinning a dated autobuild tag causes reproducible 404s.
+# The moving latest release tag is checksum-verified before use. This GPL shared
+# build is ephemeral CI tooling only; it is not bundled into production.
+RELEASE_TAG="latest"
+ASSET_NAME="ffmpeg-n9.1-latest-linux64-gpl-shared-9.1.tar.xz"
 BASE_URL="https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/$RELEASE_TAG"
 CHECKSUMS="$RUNNER_TEMP/ffmpeg-checksums.sha256"
 ARCHIVE="$RUNNER_TEMP/ffmpeg-renderer-build.tar.xz"
