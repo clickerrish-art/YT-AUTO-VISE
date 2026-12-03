@@ -2562,6 +2562,120 @@
           "researchDocument": "content/SEO-001-research-2026-12-02.md"
         }
       ]
+    },
+    {
+      "weekOf": "2027-01-25",
+      "status": "DRAFT_ONLY",
+      "items": [
+        {
+          "id": "sonicvhibez-short-025-wildlife-documentary-tips",
+          "channel": "SonicVhibez",
+          "status": "DRAFT_ONLY",
+          "targetSeconds": 55,
+          "title": "Wildlife Documentary Tips: Build a 3-Shot Story",
+          "primaryKeyword": "wildlife documentary tips",
+          "script": "Advertisement. This product is sold through my own Selar business; purchases generate revenue for my business. Wildlife documentary tips work best when each shot has a job. Start with a wide frame that shows habitat and context. Next, record a medium view of the subject's natural behaviour from a safe distance. Finish with a detail that adds information—tracks, feeding marks, feathers or a movement pattern—only when it can be filmed without disturbing wildlife. Before editing, write one sentence explaining what the viewer should learn. Arrange the three shots so the story moves from place, to behaviour, to evidence. If a shot does not support that sentence, leave it out. Never stage an interaction or imply separate moments happened together. The Complete YouTube Wildlife Creator's Vault is linked below as a creator resource.",
+          "productId": "wildlife-creators-vault",
+          "productUrl": "https://selar.com/0u19v8u99l",
+          "description": "ADVERTISEMENT\nThis product is sold through my own Selar business; purchases generate revenue for my business.\n\nWildlife documentary tips: build a clear three-shot sequence that moves from habitat, to natural behaviour, to one useful detail—without staging or disturbing wildlife.\n\nCreator resource: Complete YouTube Wildlife Creator's Vault\nhttps://selar.com/0u19v8u99l\n\nUse only footage you have the rights to use, and keep the story faithful to what the camera actually recorded.",
+          "keywordPhrases": [
+            {
+              "phrase": "wildlife documentary tips"
+            },
+            {
+              "phrase": "wildlife documentary shot list"
+            },
+            {
+              "phrase": "how to plan wildlife video shots"
+            },
+            {
+              "phrase": "wildlife storytelling for beginners"
+            },
+            {
+              "phrase": "ethical wildlife filming"
+            }
+          ],
+          "keywordEvidence": {
+            "provider": "web_search",
+            "type": "qualitative_search_intent",
+            "researchedAt": "2026-12-03T09:35:11+02:00",
+            "note": "Qualitative search-intent evidence only. Trend Report's 2 December 2026 topic page reports 93 YouTube videos from 74 channels ranking for 'wildlife documentary tips' and about 96,310 on-topic views per day for the week of 2 December. These are views on videos ranked for the topic, not searches or monthly search volume. No measured global search volume, autocomplete count, competition score or keyword-growth series was accessed; no ranking guarantee is implied.",
+            "sources": [
+              {
+                "title": "Top Wildlife Documentary Tips Videos on YouTube (Dec 2026) — Trend Report",
+                "url": "https://trendreport.com/topic/wildlife-documentary-tips/",
+                "whyRelevant": "Updated 2 December 2026; reports 93 videos from 74 channels and approximately 96,310 on-topic video views per day for the week. This is topic-view activity, not search volume."
+              },
+              {
+                "title": "Wildlife Stories: Tips on how to make a video — Sussex Wildlife Trust",
+                "url": "https://www.youtube.com/watch?v=psSzeky1ED0",
+                "whyRelevant": "A wildlife-storytelling tutorial with practical advice on turning wildlife observations into a film story; supports the educational angle without implying measured demand."
+              }
+            ]
+          },
+          "currentIntentEvidence": {
+            "provider": "web_search",
+            "type": "qualitative_search_intent",
+            "researchedAt": "2026-12-03T09:35:11+02:00",
+            "note": "Qualitative search-intent evidence only. Trend Report's 2 December 2026 topic page reports 93 YouTube videos from 74 channels ranking for 'wildlife documentary tips' and about 96,310 on-topic views per day for the week of 2 December. These are views on videos ranked for the topic, not searches or monthly search volume. No measured global search volume, autocomplete count, competition score or keyword-growth series was accessed; no ranking guarantee is implied.",
+            "sources": [
+              {
+                "title": "Top Wildlife Documentary Tips Videos on YouTube (Dec 2026) — Trend Report",
+                "url": "https://trendreport.com/topic/wildlife-documentary-tips/",
+                "whyRelevant": "Updated 2 December 2026; reports 93 videos from 74 channels and approximately 96,310 on-topic video views per day for the week. This is topic-view activity, not search volume."
+              },
+              {
+                "title": "Wildlife Stories: Tips on how to make a video — Sussex Wildlife Trust",
+                "url": "https://www.youtube.com/watch?v=psSzeky1ED0",
+                "whyRelevant": "A wildlife-storytelling tutorial with practical advice on turning wildlife observations into a film story; supports the educational angle without implying measured demand."
+              }
+            ]
+          },
+          "scriptEvidence": [
+            {
+              "title": "Top Wildlife Documentary Tips Videos on YouTube (Dec 2026) — Trend Report",
+              "url": "https://trendreport.com/topic/wildlife-documentary-tips/",
+              "whyUsed": "Updated 2 December 2026; reports 93 videos from 74 channels and approximately 96,310 on-topic video views per day for the week. This is topic-view activity, not search volume."
+            },
+            {
+              "title": "Wildlife Stories: Tips on how to make a video — Sussex Wildlife Trust",
+              "url": "https://www.youtube.com/watch?v=psSzeky1ED0",
+              "whyUsed": "A wildlife-storytelling tutorial with practical advice on turning wildlife observations into a film story; supports the educational angle without implying measured demand."
+            }
+          ],
+          "hashtags": [
+            "#WildlifeDocumentary",
+            "#WildlifeFilmmaking",
+            "#WildlifeVideography",
+            "#NatureStorytelling",
+            "#YouTubeCreator"
+          ],
+          "thumbnailDirection": "Use a genuine, creator-captured and rights-cleared vertical frame from the actual shoot. Compose a three-panel sequence labelled HABITAT / BEHAVIOUR / DETAIL. Do not fabricate animal behaviour, use stock/AI wildlife visuals, or reveal sensitive locations.",
+          "disclosure": {
+            "status": "APPROVED",
+            "relationshipStatus": "OWNER_CONFIRMED_DIRECT_SALES",
+            "requiredBeforeRelease": true,
+            "approvedAt": "2026-11-10T07:00:36+02:00",
+            "approvalReference": "Owner supplied this exact viewer-facing disclosure in a user-authored ChatGPT message on 2026-11-10 at 07:00:36+02:00; wording applies only to the Complete YouTube Wildlife Creator's Vault promotion."
+          },
+          "productionChecklist": [
+            "Show one wide habitat frame, one safe medium behaviour frame and one factual detail; each shot must support the same story sentence.",
+            "Use only genuine original creator-captured wildlife footage with retained provenance and written commercial rights; no stock or AI wildlife visuals under the current production policy.",
+            "Never bait, chase, stage, approach or disturb an animal to complete the sequence.",
+            "Do not imply that separate animals, locations or recording dates form one continuous event.",
+            "Check species and behaviour claims against reliable sources before narration and captions are finalized.",
+            "Recheck the exact Selar listing, URL and seller Click 47 before release; seller evidence in the product registry was last verified 21 November 2026.",
+            "Use the exact owner-approved ADVERTISEMENT identifier and direct-sales disclosure in the final video and description.",
+            "Use only an owner-approved narration voice with verified commercial-use rights; review the actual final audio.",
+            "Keep the finished Short between 50 and 60 seconds, targeting 55; synchronize captions to the final voice track and check phone-size readability.",
+            "Create the thumbnail only from the final rights-cleared footage; ensure its visual claim matches the actual Short.",
+            "Record SHA-256 hashes for the final MP4, captions and thumbnail; complete human factual, rights, disclosure and playback review against those exact hashes.",
+            "Keep private and DRAFT_ONLY; do not upload, schedule or publish.",
+            "Before assigning any publication slot, independently inspect the complete SonicVhibez published, private and unlisted history and the full destination schedule; calculate every actual/planned gap in Africa/Johannesburg, require at least 72 full elapsed hours, and reject any same-Africa/Johannesburg-calendar-day pair."
+          ],
+          "visibility": "private"
+        }
+      ]
     }
   ]
 }
