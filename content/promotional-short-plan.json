@@ -1458,23 +1458,28 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-19T09:51:01+02:00",
-            "note": "Qualitative search-intent evidence only; no measured volume, competition score or rising-demand metric was available. Fresh web search on 19 November 2026 surfaced the exact phrase 'Low-Light Wildlife Photography' in a 2026 guide, a specialist explainer on ISO/Auto ISO for wildlife, and a YouTube how-to on wildlife photography in low light. These results support informational intent around exposure trade-offs at dawn, dusk and shade. The YouTube view count is video performance, not search volume.",
+            "researchedAt": "2026-12-07T09:38:43+02:00",
+            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh 7 December 2026 results include a current wildlife-camera-settings tutorial and specialist wildlife low-light guides that directly discuss shutter speed, aperture and ISO trade-offs. The exact problem phrase is supported by result titles and practical instructional coverage; views are not search volume.",
             "sources": [
               {
-                "title": "Low-Light Wildlife Photography Guide: Settings, Focus & Field Techniques (2026)",
-                "url": "https://wildlifesafaris.in/low-light-wildlife-photography-guide-settings-focus-field-techniques-2026/",
-                "whyRelevant": "Exact phrase match; discusses exposure, shutter speed, aperture, ISO and focus for wildlife in low light."
+                "title": "The EXACT SETTINGS To Use For Wildlife Photography!",
+                "url": "https://www.youtube.com/watch?v=8L8i86fKYyo",
+                "whyRelevant": "YouTube tutorial published 20 March 2026 and crawled last month; explicitly covers shutter speed, aperture and ISO across lighting conditions."
               },
               {
-                "title": "ISO & Auto ISO For Wildlife Photography Explained",
-                "url": "https://natureslens.co.uk/wildlife-photography-camera-settings/iso-for-wildlife-photography/",
-                "whyRelevant": "Explains that usable ISO and shutter choices depend on sensor, subject movement and light; supports avoiding universal fixed settings."
+                "title": "Low-Light Wildlife Camera Settings: A Field Guide",
+                "url": "https://www.tuskphoto.com/journal/low-light-wildlife-camera-settings-a-field-guide",
+                "whyRelevant": "Directly addresses low-light wildlife exposure, subject movement, shutter speed, aperture and ISO."
               },
               {
-                "title": "How To Photograph Wildlife In Low Light In 4 Minutes",
-                "url": "https://www.youtube.com/watch?v=jYZs75Gxr-g",
-                "whyRelevant": "A YouTube how-to result (published 20 November 2024; 5,561 views at search time) directly addresses low-light wildlife photography and camera settings; views are not search volume."
+                "title": "How to photograph wildlife at dawn and dusk",
+                "url": "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/how-to-photograph-wildlife-at-dawn-and-dusk",
+                "whyRelevant": "Nikon's practical guide covers wildlife behaviour and low-light aperture choices at dawn and dusk."
+              },
+              {
+                "title": "The BEST Camera Settings for Beginning Wildlife Photographers",
+                "url": "https://www.shutterbug.com/content/best-camera-settings-beginning-wildlife-photographers-video",
+                "whyRelevant": "Specialist instructional result addresses dawn/dusk camera setup, aperture priority, ISO and focus tracking."
               }
             ]
           },
@@ -1503,23 +1508,28 @@
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-19T09:51:01+02:00",
-            "note": "Qualitative search-intent evidence only; no measured volume, competition score or rising-demand metric was available. Fresh web search on 19 November 2026 surfaced the exact phrase 'Low-Light Wildlife Photography' in a 2026 guide, a specialist explainer on ISO/Auto ISO for wildlife, and a YouTube how-to on wildlife photography in low light. These results support informational intent around exposure trade-offs at dawn, dusk and shade. The YouTube view count is video performance, not search volume.",
+            "researchedAt": "2026-12-07T09:38:43+02:00",
+            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh 7 December 2026 results include a current wildlife-camera-settings tutorial and specialist wildlife low-light guides that directly discuss shutter speed, aperture and ISO trade-offs. The exact problem phrase is supported by result titles and practical instructional coverage; views are not search volume.",
             "sources": [
               {
-                "title": "Low-Light Wildlife Photography Guide: Settings, Focus & Field Techniques (2026)",
-                "url": "https://wildlifesafaris.in/low-light-wildlife-photography-guide-settings-focus-field-techniques-2026/",
-                "whyRelevant": "Exact phrase match; discusses exposure, shutter speed, aperture, ISO and focus for wildlife in low light."
+                "title": "The EXACT SETTINGS To Use For Wildlife Photography!",
+                "url": "https://www.youtube.com/watch?v=8L8i86fKYyo",
+                "whyRelevant": "YouTube tutorial published 20 March 2026 and crawled last month; explicitly covers shutter speed, aperture and ISO across lighting conditions."
               },
               {
-                "title": "ISO & Auto ISO For Wildlife Photography Explained",
-                "url": "https://natureslens.co.uk/wildlife-photography-camera-settings/iso-for-wildlife-photography/",
-                "whyRelevant": "Explains that usable ISO and shutter choices depend on sensor, subject movement and light; supports avoiding universal fixed settings."
+                "title": "Low-Light Wildlife Camera Settings: A Field Guide",
+                "url": "https://www.tuskphoto.com/journal/low-light-wildlife-camera-settings-a-field-guide",
+                "whyRelevant": "Directly addresses low-light wildlife exposure, subject movement, shutter speed, aperture and ISO."
               },
               {
-                "title": "How To Photograph Wildlife In Low Light In 4 Minutes",
-                "url": "https://www.youtube.com/watch?v=jYZs75Gxr-g",
-                "whyRelevant": "A YouTube how-to result (published 20 November 2024; 5,561 views at search time) directly addresses low-light wildlife photography and camera settings; views are not search volume."
+                "title": "How to photograph wildlife at dawn and dusk",
+                "url": "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/how-to-photograph-wildlife-at-dawn-and-dusk",
+                "whyRelevant": "Nikon's practical guide covers wildlife behaviour and low-light aperture choices at dawn and dusk."
+              },
+              {
+                "title": "The BEST Camera Settings for Beginning Wildlife Photographers",
+                "url": "https://www.shutterbug.com/content/best-camera-settings-beginning-wildlife-photographers-video",
+                "whyRelevant": "Specialist instructional result addresses dawn/dusk camera setup, aperture priority, ISO and focus tracking."
               }
             ]
           }
@@ -1562,23 +1572,28 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-19T09:51:01+02:00",
-            "note": "Fresh web search on 19 November 2026 surfaced the exact topic phrase 'YouTube script hooks' and a beginner guide to writing YouTube scripts. The results repeatedly frame the opening line as a practical creator problem: match the title and first visual, name a specific viewer need, and deliver the promised value without filler or misleading curiosity gaps. This is qualitative search-intent evidence only; no measured global search volume, competition score or rising-demand metric was available.",
+            "researchedAt": "2026-12-07T09:38:43+02:00",
+            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh results include a 1 December 2026 article specifically about hooking YouTube viewers, a YouTube scripting tutorial published in September 2026, YouTube's Creator Playbook guidance on compelling openings, and a current YouTube script-template guide. These support an informational query cluster around YouTube script hooks and opening lines; no search-volume claim is made.",
             "sources": [
               {
-                "title": "YouTube script hooks: 8 opening lines that stop the skip",
-                "url": "https://artiphik.com/blog/youtube-script-hooks-that-keep-viewers",
-                "whyRelevant": "Direct phrase match; explains opening-line patterns, viewer problem callouts, demonstrations and avoiding misleading hooks."
+                "title": "How to Hook Viewers in the First 10 Seconds on YouTube",
+                "url": "https://becomeviral.com/blog/how-to-hook-viewers-in-the-first-10-seconds",
+                "whyRelevant": "Published 1 December 2026; covers YouTube opening hooks, title-to-opening alignment and writing multiple hook versions."
               },
               {
-                "title": "How to Write a YouTube Script: Beginner Templates and Tips",
-                "url": "https://www.toptal.com/creator/post/how-to-write-a-youtube-script",
-                "whyRelevant": "Recent beginner guide structures scripts around a hook, clear value, body and a relevant next step."
+                "title": "How to Script a YouTube Video That Keeps People Watching",
+                "url": "https://www.youtube.com/watch?v=mFSQ45hA-_w",
+                "whyRelevant": "YouTube tutorial published 16 September 2026; covers opening promise, hook, script structure and Shorts compression."
               },
               {
-                "title": "Beginner-Friendly YouTube Script Template and Hook Formulas",
-                "url": "https://vitscript.com/blog/beginner-friendly-youtube-script-template-and-hook-formulas",
-                "whyRelevant": "Covers cold opens and practical hook formulas for creator scripts; supports the informational need for opening examples."
+                "title": "YouTube Creator Playbook tips: the first 15 seconds",
+                "url": "https://blog.youtube/news-and-events/this-is-first-of-series-of-posts/?version=published",
+                "whyRelevant": "Official YouTube guidance says to make the subject clear early, lead with compelling content and delay branding."
+              },
+              {
+                "title": "How to Write a YouTube Video Script (Template + Examples)",
+                "url": "https://vidiq.com/blog/post/write-youtube-video-script/",
+                "whyRelevant": "Creator-education guide describes a practical hook, main-content, CTA and end-screen script structure."
               }
             ]
           },
@@ -1607,23 +1622,28 @@
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-19T09:51:01+02:00",
-            "note": "Fresh web search on 19 November 2026 surfaced the exact topic phrase 'YouTube script hooks' and a beginner guide to writing YouTube scripts. The results repeatedly frame the opening line as a practical creator problem: match the title and first visual, name a specific viewer need, and deliver the promised value without filler or misleading curiosity gaps. This is qualitative search-intent evidence only; no measured global search volume, competition score or rising-demand metric was available.",
+            "researchedAt": "2026-12-07T09:38:43+02:00",
+            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh results include a 1 December 2026 article specifically about hooking YouTube viewers, a YouTube scripting tutorial published in September 2026, YouTube's Creator Playbook guidance on compelling openings, and a current YouTube script-template guide. These support an informational query cluster around YouTube script hooks and opening lines; no search-volume claim is made.",
             "sources": [
               {
-                "title": "YouTube script hooks: 8 opening lines that stop the skip",
-                "url": "https://artiphik.com/blog/youtube-script-hooks-that-keep-viewers",
-                "whyRelevant": "Direct phrase match; explains opening-line patterns, viewer problem callouts, demonstrations and avoiding misleading hooks."
+                "title": "How to Hook Viewers in the First 10 Seconds on YouTube",
+                "url": "https://becomeviral.com/blog/how-to-hook-viewers-in-the-first-10-seconds",
+                "whyRelevant": "Published 1 December 2026; covers YouTube opening hooks, title-to-opening alignment and writing multiple hook versions."
               },
               {
-                "title": "How to Write a YouTube Script: Beginner Templates and Tips",
-                "url": "https://www.toptal.com/creator/post/how-to-write-a-youtube-script",
-                "whyRelevant": "Recent beginner guide structures scripts around a hook, clear value, body and a relevant next step."
+                "title": "How to Script a YouTube Video That Keeps People Watching",
+                "url": "https://www.youtube.com/watch?v=mFSQ45hA-_w",
+                "whyRelevant": "YouTube tutorial published 16 September 2026; covers opening promise, hook, script structure and Shorts compression."
               },
               {
-                "title": "Beginner-Friendly YouTube Script Template and Hook Formulas",
-                "url": "https://vitscript.com/blog/beginner-friendly-youtube-script-template-and-hook-formulas",
-                "whyRelevant": "Covers cold opens and practical hook formulas for creator scripts; supports the informational need for opening examples."
+                "title": "YouTube Creator Playbook tips: the first 15 seconds",
+                "url": "https://blog.youtube/news-and-events/this-is-first-of-series-of-posts/?version=published",
+                "whyRelevant": "Official YouTube guidance says to make the subject clear early, lead with compelling content and delay branding."
+              },
+              {
+                "title": "How to Write a YouTube Video Script (Template + Examples)",
+                "url": "https://vidiq.com/blog/post/write-youtube-video-script/",
+                "whyRelevant": "Creator-education guide describes a practical hook, main-content, CTA and end-screen script structure."
               }
             ]
           }
