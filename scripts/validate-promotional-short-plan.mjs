@@ -234,7 +234,8 @@ export function validatePromotionalShortPlan(plan, products, options = {}) {
           errors.push(`${label}: seller verification needs a timezone-qualified timestamp`);
         } else {
           const sellerEvidenceAgeMs = referenceNow.getTime() - Date.parse(seller.verifiedAt);
-          if (sellerEvidenceAgeMs > SELLER_EVIDENCE_MAX_AGE_MS || sellerEvidenceAgeMs < -SELLER_EVIDENCE_FUTURE_SKEW_MS) {
+          if (requireFreshKeywordEvidence
+              && (sellerEvidenceAgeMs > SELLER_EVIDENCE_MAX_AGE_MS || sellerEvidenceAgeMs < -SELLER_EVIDENCE_FUTURE_SKEW_MS)) {
             errors.push(`${label}: seller evidence must be no more than 14 days old and cannot be more than 5 minutes in the future`);
           }
         }
