@@ -1014,3 +1014,14 @@ test("2026-12-07 B-roll and editing Shorts have fresh qualitative SEO evidence a
   assert.equal(checkedInPlan.schedulingEnabled, false);
   assert.deepEqual(validatePlan(checkedInPlan, products), []);
 });
+
+
+test("seller evidence freshness is enforced for current and future weeks, not archived draft weeks", () => {
+  const now = new Date("2026-12-08T09:00:00+02:00");
+  const errors = validatePromotionalShortPlan(checkedInPlan, products, { now });
+  const sellerErrors = errors.filter(error => error.includes("seller evidence must be no more than 14 days old"));
+  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-003-prompt-framework")), false);
+  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-010-wildlife-shot-list")), false);
+  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-011-wildlife-broll")), true);
+  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-025-wildlife-documentary-tips")), true);
+});
