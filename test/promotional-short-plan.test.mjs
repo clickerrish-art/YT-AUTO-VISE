@@ -1012,7 +1012,11 @@ test("2026-12-07 B-roll and editing Shorts have fresh qualitative SEO evidence a
   }
   assert.equal(checkedInPlan.publicationEnabled, false);
   assert.equal(checkedInPlan.schedulingEnabled, false);
-  assert.deepEqual(validatePlan(checkedInPlan, products), []);
+  // Freeze validation at the date of the recorded SEO/seller evidence snapshot.
+  // The separate freshness test below evaluates the plan against the actual later date.
+  assert.deepEqual(validatePlan(checkedInPlan, products, {
+    now: new Date("2026-12-02T09:00:00+02:00")
+  }), []);
 });
 
 
