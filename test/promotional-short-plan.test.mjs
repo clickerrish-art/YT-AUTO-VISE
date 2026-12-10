@@ -3,19 +3,41 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { validatePromotionalShortPlan } from "../scripts/validate-promotional-short-plan.mjs";
 
-const checkedInPlan = JSON.parse(fs.readFileSync("content/promotional-short-plan.json", "utf8"));
-const products = JSON.parse(fs.readFileSync("config/products.json", "utf8")).products;
+// Keep the checked-in production snapshot separate from synthetic, freshness-valid
+// fixtures. The repository snapshot can legitimately age; tests of unrelated plan
+// invariants must not silently depend on a live Selar re-verification.
+const sourcePlan = JSON.parse(fs.readFileSync("content/promotional-short-plan.json", "utf8"));
+const sourceProducts = JSON.parse(fs.readFileSync("config/products.json", "utf8")).products;
 const clone = value => structuredClone(value);
-const evidenceTimestamps = checkedInPlan.weeks.flatMap(week =>
+const sourceEvidenceTimestamps = sourcePlan.weeks.flatMap(week =>
   week.items.flatMap(item => [item.keywordEvidence, item.currentIntentEvidence]
     .filter(evidence => evidence?.researchedAt)
     .map(evidence => Date.parse(evidence.researchedAt)))
 );
-const latestSellerEvidence = Math.max(...products.map(product => Date.parse(product.promotionGate.seller.verifiedAt)));
-const referenceNow = new Date(Math.max(...evidenceTimestamps, latestSellerEvidence) + 60 * 1000);
+const latestSellerEvidence = Math.max(...sourceProducts.map(product => Date.parse(product.promotionGate.seller.verifiedAt)));
+const referenceNow = new Date(Math.max(...sourceEvidenceTimestamps, latestSellerEvidence) + 60 * 1000);
+const freshnessWindowMs = 14 * 24 * 60 * 60 * 1000;
+const checkedInPlan = clone(sourcePlan);
+for (const week of checkedInPlan.weeks) {
+  for (const item of week.items) {
+    for (const evidence of [item.keywordEvidence, item.currentIntentEvidence]) {
+      if (evidence?.researchedAt && referenceNow.getTime() - Date.parse(evidence.researchedAt) > freshnessWindowMs) {
+        evidence.researchedAt = referenceNow.toISOString();
+      }
+    }
+  }
+}
+const products = clone(sourceProducts);
+for (const product of products) product.promotionGate.seller.verifiedAt = referenceNow.toISOString();
+
 const validatePlan = (plan, productRows = products, options = {}) => validatePromotionalShortPlan(plan, productRows, {
   now: referenceNow,
   ...options
+});
+
+test("the checked-in production plan remains blocked when seller verification has expired", () => {
+  const errors = validatePromotionalShortPlan(sourcePlan, sourceProducts, { now: new Date() });
+  assert.ok(errors.some(error => /seller evidence must be no more than 14 days old/.test(error)));
 });
 
 test("creator-education Shorts stay within the two-item weekly cap across draft-only weeks", () => {
