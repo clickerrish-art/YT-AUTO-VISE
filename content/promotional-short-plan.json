@@ -1803,64 +1803,64 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-22T10:59:07+02:00",
-            "note": "Qualitative search-intent evidence only. vidIQ's current title guide directly addresses how to write YouTube titles, front-loading natural keywords and matching viewer intent; NPS and Audubon provide authoritative ethical-filming context so the title describes observable footage rather than a fabricated or disturbing encounter. No measured global search volume, competition score or rising-search metric was accessed or claimed; no paid vidIQ keyword credits were used.",
+            "researchedAt": "2026-12-10T09:50:58+02:00",
+            "note": "Fresh 10 December 2026 qualitative search-intent check: official YouTube guidance directly supports accurate, concise, searchable titles with the main topic near the beginning and matching description language; BBC natural-history editorial guidance supports describing only what the real footage establishes. These are qualitative intent and editorial evidence, not measured global search volume, competition or trend data. No vidIQ credits were spent.",
             "sources": [
               {
-                "title": "How to Write YouTube Titles That Get More Clicks",
-                "url": "https://vidiq.com/blog/post/youtube-video-title/",
-                "whyRelevant": "Updated 19 August 2026; explains viewer-intent matching, natural keyword placement near the beginning and specific, accurate promises. It explicitly says no title formula guarantees views."
+                "title": "Thumbnail & title tips — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12340300",
+                "whyRelevant": "Official YouTube guidance says titles should accurately represent the video, stay succinct, place important words near the beginning, and use searchable titles that clearly tell viewers what to expect."
               },
               {
-                "title": "Photography & Wildlife Watching — Yellowstone National Park",
-                "url": "https://home.nps.gov/yell/planyourvisit/photography.htm",
-                "whyRelevant": "National Park Service guidance says never approach or pursue wildlife for a picture and to back away if an animal moves closer; its distances are Yellowstone-specific and are not generalized here."
+                "title": "Tips for video descriptions — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12948449",
+                "whyRelevant": "Official YouTube guidance recommends describing the video in the first visible lines, using one or two main topic terms naturally in both title and description, and checking actual viewer search terms in YouTube Analytics."
               },
               {
-                "title": "Audubon’s Guide to Ethical Bird Photography and Videography",
-                "url": "https://www.audubon.org/photography/awards/audubons-guide-ethical-bird-photography-and-videography",
-                "whyRelevant": "Audubon emphasizes truthful captions, respecting natural behavior, and retreating if an approach changes a bird's behavior; supports describing only what footage can establish."
+                "title": "Recording the Natural World — BBC Editorial Policy Guidance",
+                "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/natural-world.pdf",
+                "whyRelevant": "BBC natural-history guidance emphasizes truthful sequences and not implying that footage shows a different animal, event or location than was actually filmed."
               }
             ]
           },
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-22T10:59:07+02:00",
-            "note": "The indexed title guide and wildlife-photography guidance support a clear informational query: writing accurate YouTube titles for wildlife footage. This is qualitative intent evidence, not measured search demand.",
+            "researchedAt": "2026-12-10T09:50:58+02:00",
+            "note": "Current official platform guidance confirms the viewer problem addressed by this draft: writing accurate, searchable video titles and matching the first description lines to the video's real subject. BBC natural-history editorial guidance reinforces the wildlife-specific accuracy requirement. This is qualitative evidence only; no global volume, competition or trend metric was measured.",
             "sources": [
               {
-                "title": "How to Write YouTube Titles That Get More Clicks",
-                "url": "https://vidiq.com/blog/post/youtube-video-title/",
-                "whyRelevant": "Updated 19 August 2026; explains viewer-intent matching, natural keyword placement near the beginning and specific, accurate promises. It explicitly says no title formula guarantees views."
+                "title": "Thumbnail & title tips — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12340300",
+                "whyRelevant": "Official YouTube guidance says titles should accurately represent the video, stay succinct, place important words near the beginning, and use searchable titles that clearly tell viewers what to expect."
               },
               {
-                "title": "Photography & Wildlife Watching — Yellowstone National Park",
-                "url": "https://home.nps.gov/yell/planyourvisit/photography.htm",
-                "whyRelevant": "National Park Service guidance says never approach or pursue wildlife for a picture and to back away if an animal moves closer; its distances are Yellowstone-specific and are not generalized here."
+                "title": "Tips for video descriptions — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12948449",
+                "whyRelevant": "Official YouTube guidance recommends describing the video in the first visible lines, using one or two main topic terms naturally in both title and description, and checking actual viewer search terms in YouTube Analytics."
               },
               {
-                "title": "Audubon’s Guide to Ethical Bird Photography and Videography",
-                "url": "https://www.audubon.org/photography/awards/audubons-guide-ethical-bird-photography-and-videography",
-                "whyRelevant": "Audubon emphasizes truthful captions, respecting natural behavior, and retreating if an approach changes a bird's behavior; supports describing only what footage can establish."
+                "title": "Recording the Natural World — BBC Editorial Policy Guidance",
+                "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/natural-world.pdf",
+                "whyRelevant": "BBC natural-history guidance emphasizes truthful sequences and not implying that footage shows a different animal, event or location than was actually filmed."
               }
             ]
           },
           "scriptEvidence": [
             {
-              "title": "How to Write YouTube Titles That Get More Clicks",
-              "url": "https://vidiq.com/blog/post/youtube-video-title/",
-              "whyUsed": "Updated 19 August 2026; explains viewer-intent matching, natural keyword placement near the beginning and specific, accurate promises. It explicitly says no title formula guarantees views."
+              "title": "Thumbnail & title tips — YouTube Help",
+              "url": "https://support.google.com/youtube/answer/12340300",
+              "whyUsed": "Official YouTube guidance says titles should accurately represent the video, stay succinct, place important words near the beginning, and use searchable titles that clearly tell viewers what to expect."
             },
             {
-              "title": "Photography & Wildlife Watching — Yellowstone National Park",
-              "url": "https://home.nps.gov/yell/planyourvisit/photography.htm",
-              "whyUsed": "National Park Service guidance says never approach or pursue wildlife for a picture and to back away if an animal moves closer; its distances are Yellowstone-specific and are not generalized here."
+              "title": "Tips for video descriptions — YouTube Help",
+              "url": "https://support.google.com/youtube/answer/12948449",
+              "whyUsed": "Official YouTube guidance recommends describing the video in the first visible lines, using one or two main topic terms naturally in both title and description, and checking actual viewer search terms in YouTube Analytics."
             },
             {
-              "title": "Audubon’s Guide to Ethical Bird Photography and Videography",
-              "url": "https://www.audubon.org/photography/awards/audubons-guide-ethical-bird-photography-and-videography",
-              "whyUsed": "Audubon emphasizes truthful captions, respecting natural behavior, and retreating if an approach changes a bird's behavior; supports describing only what footage can establish."
+              "title": "Recording the Natural World — BBC Editorial Policy Guidance",
+              "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/natural-world.pdf",
+              "whyUsed": "BBC natural-history guidance emphasizes truthful sequences and not implying that footage shows a different animal, event or location than was actually filmed."
             }
           ],
           "hashtags": [
