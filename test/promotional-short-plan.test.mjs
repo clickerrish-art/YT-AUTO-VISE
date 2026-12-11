@@ -9,21 +9,15 @@ import { validatePromotionalShortPlan } from "../scripts/validate-promotional-sh
 const sourcePlan = JSON.parse(fs.readFileSync("content/promotional-short-plan.json", "utf8"));
 const sourceProducts = JSON.parse(fs.readFileSync("config/products.json", "utf8")).products;
 const clone = value => structuredClone(value);
-const sourceEvidenceTimestamps = sourcePlan.weeks.flatMap(week =>
-  week.items.flatMap(item => [item.keywordEvidence, item.currentIntentEvidence]
-    .filter(evidence => evidence?.researchedAt)
-    .map(evidence => Date.parse(evidence.researchedAt)))
-);
-const latestSellerEvidence = Math.max(...sourceProducts.map(product => Date.parse(product.promotionGate.seller.verifiedAt)));
-const referenceNow = new Date(Math.max(...sourceEvidenceTimestamps, latestSellerEvidence) + 60 * 1000);
-const freshnessWindowMs = 14 * 24 * 60 * 60 * 1000;
+// Use a fixed test clock and synthetic timestamps for the copied fixtures.
+// The real checked-in snapshot is still validated against the real clock in the
+// dedicated expiry test below; fixture validity must not drift with CI run time.
+const referenceNow = new Date("2026-12-10T07:00:00.000Z");
 const checkedInPlan = clone(sourcePlan);
 for (const week of checkedInPlan.weeks) {
   for (const item of week.items) {
     for (const evidence of [item.keywordEvidence, item.currentIntentEvidence]) {
-      if (evidence?.researchedAt && referenceNow.getTime() - Date.parse(evidence.researchedAt) > freshnessWindowMs) {
-        evidence.researchedAt = referenceNow.toISOString();
-      }
+      if (evidence) evidence.researchedAt = referenceNow.toISOString();
     }
   }
 }
