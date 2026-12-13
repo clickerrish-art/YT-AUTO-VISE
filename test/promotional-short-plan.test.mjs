@@ -12,12 +12,12 @@ const clone = value => structuredClone(value);
 // Use a fixed test clock and synthetic timestamps for the copied fixtures.
 // The real checked-in snapshot is still validated against the real clock in the
 // dedicated expiry test below; fixture validity must not drift with CI run time.
-const referenceNow = new Date("2026-12-10T07:00:00.000Z");
+const referenceNow = new Date("2026-12-02T07:39:54.000Z");
 const checkedInPlan = clone(sourcePlan);
 for (const week of checkedInPlan.weeks) {
   for (const item of week.items) {
     for (const evidence of [item.keywordEvidence, item.currentIntentEvidence]) {
-      if (evidence) evidence.researchedAt = referenceNow.toISOString();
+      if (evidence) evidence.researchedAt = "2026-12-02T09:39:54+02:00";
     }
   }
 }
