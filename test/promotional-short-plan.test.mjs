@@ -1031,7 +1031,9 @@ test("2026-12-07 B-roll and editing Shorts have fresh qualitative SEO evidence a
   // Freeze validation at the date of the recorded SEO/seller evidence snapshot.
   // The separate freshness test below evaluates the plan against the actual later date.
   assert.deepEqual(validatePlan(checkedInPlan, products, {
-    now: new Date("2026-12-02T09:00:00+02:00")
+    // The recorded research timestamp is 09:39:54 SAST; freeze after that
+    // timestamp so the test checks content validity, not wall-clock drift.
+    now: new Date("2026-12-02T09:40:00+02:00")
   }), []);
 });
 
@@ -1039,9 +1041,24 @@ test("2026-12-07 B-roll and editing Shorts have fresh qualitative SEO evidence a
 test("seller evidence freshness is enforced for current and future weeks, not archived draft weeks", () => {
   const now = new Date("2026-12-08T09:00:00+02:00");
   const errors = validatePromotionalShortPlan(checkedInPlan, products, { now });
-  const sellerErrors = errors.filter(error => error.includes("seller evidence must be no more than 14 days old"));
-  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-003-prompt-framework")), false);
-  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-010-wildlife-shot-list")), false);
-  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-011-wildlife-broll")), true);
-  assert.equal(sellerErrors.some(error => error.includes("sonicvhibez-short-025-wildlife-documentary-tips")), true);
+  const sellerErrors = errors
+    .filter(error => error.includes("seller evidence must be no more than 14 days old"))
+    .map(error => error.split(":")[0])
+    .sort();
+  const currentMonday = "2026-12-07";
+  const productByUrl = new Map(products.map(product => [product.url, product]));
+  const expectedStaleIds = checkedInPlan.weeks
+    .filter(week => week.weekOf >= currentMonday)
+    .flatMap(week => week.items)
+    .filter(item => {
+      const seller = productByUrl.get(item.productUrl)?.promotionGate?.seller;
+      return seller?.verifiedAt
+        && now.getTime() - Date.parse(seller.verifiedAt) > 14 * 24 * 60 * 60 * 1000;
+    })
+    .map(item => item.id)
+    .sort();
+
+  assert.deepEqual(sellerErrors, expectedStaleIds);
+  assert.equal(sellerErrors.includes("sonicvhibez-short-003-prompt-framework"), false,
+    "archived weeks must not be blocked by expired seller evidence");
 });
