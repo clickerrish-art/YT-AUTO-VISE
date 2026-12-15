@@ -1202,28 +1202,23 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-12-01T10:04:20+02:00",
-            "note": "Qualitative search-intent evidence only. Fresh global search results surfaced the exact informational query YouTube Shorts analytics and closely related phrases about Shown in feed, Stayed to watch/viewed versus swiped away, engaged views, average view duration and reading retention. Official YouTube Help confirms that since 24 August 2026 public views count when playback starts, while engaged Shorts views remain relevant to YPP earnings and eligibility. No measured search volume, autocomplete count, competition score or trend series was available; no volume or ranking claim is made.",
+            "researchedAt": "2026-12-15T09:33:04+02:00",
+            "note": "Fresh qualitative search-intent refresh on 15 December 2026. Exact and related queries surfaced official YouTube Help guidance for Shorts analytics, including Shown in feed and how many chose to view, and YouTube's August 2026 explanation distinguishing first-frame views from engaged views. These directly support the video's three-part lesson: opening choice, continued engagement and subscriber outcomes. No measured global search volume, autocomplete counts, competition score or trend series was available; no volume or ranking claim is made.",
             "sources": [
+              {
+                "title": "Content tab insights tips — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12942217",
+                "whyRelevant": "Official Shorts analytics documentation defines Shown in feed and how many chose to view, and recommends comparing Shorts of the same type."
+              },
+              {
+                "title": "What are 'Engaged' Views on YouTube? — YouTube Blog",
+                "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/",
+                "whyRelevant": "YouTube's 19 August 2026 explanation states that from 24 August 2026 views count from the first frame while engaged views remain a distinct measure."
+              },
               {
                 "title": "Understand your YouTube content performance — YouTube Help",
                 "url": "https://support.google.com/youtube/answer/12220281",
-                "whyRelevant": "Official guidance describes the Content tab and the 24 August 2026 view-count change; it distinguishes broad view counting from engaged Shorts views used for YPP earnings and eligibility."
-              },
-              {
-                "title": "YouTube Shorts analytics: viewed vs swiped away, explained — RipClip",
-                "url": "https://ripclip.org/youtube-shorts-analytics-explained",
-                "whyRelevant": "Updated 21 November 2026; explains Shown in feed, Stayed to watch, engaged views, average view duration and where these appear in YouTube Studio."
-              },
-              {
-                "title": "YouTube Shorts Performance Analysis: How to Read Your Analytics and Grow — InstaTrackr",
-                "url": "https://instatrackr.com/youtube-shorts-performance-analysis/",
-                "whyRelevant": "Published 22 November 2026; recent beginner-focused explanation of reading Shorts metrics in sequence, including Stayed to watch, engaged views, average view duration and subscribers gained."
-              },
-              {
-                "title": "YouTube Shorts Analytics: 8 Metrics That Matter in 2026 — Faceless.so",
-                "url": "https://faceless.so/blog/youtube-shorts-analytics-8-metrics-to-track-1",
-                "whyRelevant": "Recent 2026 guide uses current Shorts terminology and explains how the opening, retention and subsequent viewer actions answer different diagnostic questions."
+                "whyRelevant": "Official current guidance defines engaged views, Stayed to watch, average view duration and the Shorts content analytics reports."
               }
             ]
           },
@@ -1319,23 +1314,23 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-12-02T09:39:54+02:00",
-            "note": "Qualitative search-intent evidence only. No measured global search volume or numerical volume was available; no measured volume, YouTube autocomplete count, competition score or trend series was accessed. No numerical demand or ranking claim is made. Fresh exact and related searches surfaced relevant official and specialist how-to guidance, supporting an informational audience problem rather than a volume estimate.",
+            "researchedAt": "2026-12-15T09:33:04+02:00",
+            "note": "Fresh qualitative search-intent refresh on 15 December 2026. Exact and related searches for wildlife audio recording, wildlife sound recording tips and outdoor wind noise surfaced specialist field-recording guidance on microphone wind protection, wind direction and microphone/recorder selection. This is direct instructional evidence for the Short's audience problem. No measured global search volume, autocomplete counts, competition score or trend series was available; no volume or ranking claim is made.",
             "sources": [
               {
-                "title": "Sound recording tips — Cornell Lab of Ornithology / Macaulay Library",
+                "title": "Accessories — Macaulay Library",
+                "url": "https://www.macaulaylibrary.org/resources/audio-recording-gear/accessories/",
+                "whyRelevant": "Specialist wildlife-audio guidance explains why wind overloads microphones and how foam and other windscreens differ by wind conditions."
+              },
+              {
+                "title": "Sound recording tips — Cornell Lab / Macaulay Library",
                 "url": "https://support.ebird.org/en/support/solutions/articles/48001064298-sound-recording-tips",
-                "whyRelevant": "Official field-recording guidance covers directional microphone aim, safe record levels, quiet handling, shock mounts and windscreens."
+                "whyRelevant": "Official field-recording advice supports microphone aim, recording levels, wind protection and quiet handling."
               },
               {
-                "title": "Lesson 5.1 · Field recording: tools and techniques — Soundscapes of South Europe",
-                "url": "https://soundscapesofsoutheurope.org/apse/open-course/course-2/lesson-5-1/",
-                "whyRelevant": "Open field-recording lesson explains shotgun microphones for single animals, windshields, staying still, recording several minutes and avoiding playback or disturbance."
-              },
-              {
-                "title": "Left and Right Acoustic High-Pass Filter — Wildlife Acoustics SM5 User Guide",
-                "url": "https://answers.wildlifeacoustics.com/r/en-US/Song-Meter-SM5-User-Guide/Left-and-Right-Acoustic-High-Pass-Filter",
-                "whyRelevant": "Device-specific guidance shows that high-pass filtering can reduce wind rumble but also removes low-frequency signals; the script therefore warns against enabling it automatically."
+                "title": "Choosing recording gear — Macaulay Library",
+                "url": "https://www.macaulaylibrary.org/resources/audio-recording-gear/",
+                "whyRelevant": "Specialist guide compares self-contained recording devices with separate microphones and recorders for wildlife sound capture."
               }
             ]
           },
