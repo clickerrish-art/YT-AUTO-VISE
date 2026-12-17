@@ -1453,28 +1453,23 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-12-07T09:38:43+02:00",
-            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh 7 December 2026 results include a current wildlife-camera-settings tutorial and specialist wildlife low-light guides that directly discuss shutter speed, aperture and ISO trade-offs. The exact problem phrase is supported by result titles and practical instructional coverage; views are not search volume.",
+            "researchedAt": "2026-12-17T09:45:27+02:00",
+            "note": "Fresh qualitative evidence only. Search results directly address low-light wildlife photography, exposure choices and animal movement. No measured global search volume, autocomplete count, competition score or trend metric was obtained; no search-demand number is claimed.",
             "sources": [
               {
-                "title": "The EXACT SETTINGS To Use For Wildlife Photography!",
-                "url": "https://www.youtube.com/watch?v=8L8i86fKYyo",
-                "whyRelevant": "YouTube tutorial published 20 March 2026 and crawled last month; explicitly covers shutter speed, aperture and ISO across lighting conditions."
+                "title": "Low-Light Wildlife Photography: Making the Most of the Darkness",
+                "url": "https://www.kylegoetsch.com/blogs/photography-stories/low-light-wildlife-photography-making-the-most-of-the-darkness",
+                "whyRelevant": "Specialist guide crawled this week; directly discusses aperture, shutter speed, Auto ISO, autofocus and noise trade-offs for wildlife in low light."
               },
               {
-                "title": "Low-Light Wildlife Camera Settings: A Field Guide",
-                "url": "https://www.tuskphoto.com/journal/low-light-wildlife-camera-settings-a-field-guide",
-                "whyRelevant": "Directly addresses low-light wildlife exposure, subject movement, shutter speed, aperture and ISO."
+                "title": "Wildlife Photography in India: Settings, Lenses and Ethics",
+                "url": "https://www.nikon.co.in/articles/wildlife-photography-india-settings-ethics",
+                "whyRelevant": "Nikon practical guidance covers dawn/dusk light, subject movement, shutter speed and ISO, supporting accurate camera-setting advice."
               },
               {
-                "title": "How to photograph wildlife at dawn and dusk",
-                "url": "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/how-to-photograph-wildlife-at-dawn-and-dusk",
-                "whyRelevant": "Nikon's practical guide covers wildlife behaviour and low-light aperture choices at dawn and dusk."
-              },
-              {
-                "title": "The BEST Camera Settings for Beginning Wildlife Photographers",
-                "url": "https://www.shutterbug.com/content/best-camera-settings-beginning-wildlife-photographers-video",
-                "whyRelevant": "Specialist instructional result addresses dawn/dusk camera setup, aperture priority, ISO and focus tracking."
+                "title": "How to Take Great Wildlife Photos",
+                "url": "https://www.rei.com/learn/expert-advice/how-to-take-great-wildlife-photos.html",
+                "whyRelevant": "REI instructional guide explains that shutter speed should reflect whether an animal is still, moving or flying and describes aperture-priority and ISO choices."
               }
             ]
           },
@@ -1503,28 +1498,23 @@
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-12-07T09:38:43+02:00",
-            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh 7 December 2026 results include a current wildlife-camera-settings tutorial and specialist wildlife low-light guides that directly discuss shutter speed, aperture and ISO trade-offs. The exact problem phrase is supported by result titles and practical instructional coverage; views are not search volume.",
+            "researchedAt": "2026-12-17T09:45:27+02:00",
+            "note": "Fresh qualitative evidence only. Search results directly address low-light wildlife photography, exposure choices and animal movement. No measured global search volume, autocomplete count, competition score or trend metric was obtained; no search-demand number is claimed.",
             "sources": [
               {
-                "title": "The EXACT SETTINGS To Use For Wildlife Photography!",
-                "url": "https://www.youtube.com/watch?v=8L8i86fKYyo",
-                "whyRelevant": "YouTube tutorial published 20 March 2026 and crawled last month; explicitly covers shutter speed, aperture and ISO across lighting conditions."
+                "title": "Low-Light Wildlife Photography: Making the Most of the Darkness",
+                "url": "https://www.kylegoetsch.com/blogs/photography-stories/low-light-wildlife-photography-making-the-most-of-the-darkness",
+                "whyRelevant": "Specialist guide crawled this week; directly discusses aperture, shutter speed, Auto ISO, autofocus and noise trade-offs for wildlife in low light."
               },
               {
-                "title": "Low-Light Wildlife Camera Settings: A Field Guide",
-                "url": "https://www.tuskphoto.com/journal/low-light-wildlife-camera-settings-a-field-guide",
-                "whyRelevant": "Directly addresses low-light wildlife exposure, subject movement, shutter speed, aperture and ISO."
+                "title": "Wildlife Photography in India: Settings, Lenses and Ethics",
+                "url": "https://www.nikon.co.in/articles/wildlife-photography-india-settings-ethics",
+                "whyRelevant": "Nikon practical guidance covers dawn/dusk light, subject movement, shutter speed and ISO, supporting accurate camera-setting advice."
               },
               {
-                "title": "How to photograph wildlife at dawn and dusk",
-                "url": "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/how-to-photograph-wildlife-at-dawn-and-dusk",
-                "whyRelevant": "Nikon's practical guide covers wildlife behaviour and low-light aperture choices at dawn and dusk."
-              },
-              {
-                "title": "The BEST Camera Settings for Beginning Wildlife Photographers",
-                "url": "https://www.shutterbug.com/content/best-camera-settings-beginning-wildlife-photographers-video",
-                "whyRelevant": "Specialist instructional result addresses dawn/dusk camera setup, aperture priority, ISO and focus tracking."
+                "title": "How to Take Great Wildlife Photos",
+                "url": "https://www.rei.com/learn/expert-advice/how-to-take-great-wildlife-photos.html",
+                "whyRelevant": "REI instructional guide explains that shutter speed should reflect whether an animal is still, moving or flying and describes aperture-priority and ISO choices."
               }
             ]
           }
@@ -1567,28 +1557,23 @@
           "keywordEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-12-07T09:38:43+02:00",
-            "note": "Qualitative search-intent evidence only; no measured global volume, competition score, autocomplete count or trend metric was available. Fresh results include a 1 December 2026 article specifically about hooking YouTube viewers, a YouTube scripting tutorial published in September 2026, YouTube's Creator Playbook guidance on compelling openings, and a current YouTube script-template guide. These support an informational query cluster around YouTube script hooks and opening lines; no search-volume claim is made.",
+            "researchedAt": "2026-12-17T09:45:27+02:00",
+            "note": "Fresh qualitative evidence only. Current creator-education results explicitly address YouTube Shorts script structure, opening hooks and first-frame clarity. No measured global search volume, autocomplete count, competition score or trend metric was obtained; views are not search volume.",
             "sources": [
               {
-                "title": "How to Hook Viewers in the First 10 Seconds on YouTube",
-                "url": "https://becomeviral.com/blog/how-to-hook-viewers-in-the-first-10-seconds",
-                "whyRelevant": "Published 1 December 2026; covers YouTube opening hooks, title-to-opening alignment and writing multiple hook versions."
+                "title": "How to Write a YouTube Shorts Script That Holds Retention",
+                "url": "https://www.uptube.io/blog/how-to-write-a-youtube-shorts-script",
+                "whyRelevant": "Updated 13 December 2026; covers a focused hook, setup, payoff and CTA structure for Shorts."
               },
               {
-                "title": "How to Script a YouTube Video That Keeps People Watching",
-                "url": "https://www.youtube.com/watch?v=mFSQ45hA-_w",
-                "whyRelevant": "YouTube tutorial published 16 September 2026; covers opening promise, hook, script structure and Shorts compression."
+                "title": "How to Structure a YouTube Shorts Script (With a Template)",
+                "url": "https://scriptengine.co/blog/youtube-shorts-script-structure",
+                "whyRelevant": "Updated 30 September 2026; explains hook, context, payoff, loop and on-screen text for short-form scripts."
               },
               {
-                "title": "YouTube Creator Playbook tips: the first 15 seconds",
-                "url": "https://blog.youtube/news-and-events/this-is-first-of-series-of-posts/?version=published",
-                "whyRelevant": "Official YouTube guidance says to make the subject clear early, lead with compelling content and delay branding."
-              },
-              {
-                "title": "How to Write a YouTube Video Script (Template + Examples)",
-                "url": "https://vidiq.com/blog/post/write-youtube-video-script/",
-                "whyRelevant": "Creator-education guide describes a practical hook, main-content, CTA and end-screen script structure."
+                "title": "How to write a hook for YouTube Shorts",
+                "url": "https://azelify.com/blog/video-marketing/how-to-write-a-hook",
+                "whyRelevant": "Published 26 November 2026; analyses opening clarity and the relationship between first frame, first line and viewer payoff."
               }
             ]
           },
