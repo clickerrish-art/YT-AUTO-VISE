@@ -1639,10 +1639,10 @@
           "channel": "SonicVhibez",
           "status": "DRAFT_ONLY",
           "targetSeconds": 55,
-          "title": "YouTube Thumbnail Brief: 4 Details Before Design",
-          "primaryKeyword": "YouTube thumbnail brief",
+          "title": "YouTube Thumbnail Design Brief: 4 Details to Set First",
+          "primaryKeyword": "YouTube thumbnail design",
           "script": "[INTERNAL HOLD — NOT SPOKEN.] Before you open a design tool, write a YouTube thumbnail brief in four lines. First, name the viewer and the question they want answered. Second, state the title’s promise in plain language. Third, choose one genuine image that supports that promise; never invent an encounter or imply a moment your footage does not show. Fourth, set the design limits: one focal point, minimal text, strong contrast, and readable at phone size. Write down the proof element too: what in the actual clip makes the promise credible? Specify what must stay out: fake animals, copied competitor artwork, invented text, or a false reaction. Then check the pair. The title explains the subject; the thumbnail adds a visual reason to care without repeating the title. Preview it small before approval. Save the brief before design begins.",
-          "description": "YouTube thumbnail brief: define the viewer question, title promise, genuine proof image and design limits before anyone starts designing.\n\nDISCLOSURE HOLD — proposed wording is not approved for this product. The direct-sales relationship is owner-confirmed, but exact viewer-facing wording has not been approved. Do not publish or schedule.\nProposed wording, not approved: “This product is sold through my own Selar business; purchases generate revenue for my business.”\n\nResource: The Full Video Creation Prompt Pack Premium Edition\nhttps://selar.com/539497q11t\n\nSeller: Click 47 — listing and seller evidence last verified 2026-11-21; recheck before release.",
+          "description": "YouTube thumbnail design starts with a clear brief: define the viewer, promise, proof image and design limits before opening a design tool.\n\nDISCLOSURE HOLD — this product's exact viewer-facing direct-sales wording is not yet owner-approved. Do not publish or schedule.\nProposed wording only, not approved: “This product is sold through my own Selar business; purchases generate revenue for my business.”\n\nResource: The Full Video Creation Prompt Pack Premium Edition\nhttps://selar.com/539497q11t\n\nSeller: Click 47 — seller evidence last verified 2026-11-21; refresh the exact listing before release.",
           "productId": "video-creation-prompt-pack-premium",
           "productUrl": "https://selar.com/539497q11t",
           "disclosure": {
@@ -1654,70 +1654,120 @@
           "visibility": "private",
           "keywordPhrases": [
             {
-              "phrase": "YouTube thumbnail brief"
+              "phrase": "YouTube thumbnail design"
+            },
+            {
+              "phrase": "how to make a YouTube thumbnail"
+            },
+            {
+              "phrase": "YouTube thumbnail tutorial"
+            },
+            {
+              "phrase": "YouTube thumbnail tips"
+            },
+            {
+              "phrase": "YouTube thumbnail size"
             },
             {
               "phrase": "YouTube thumbnail design brief"
             },
             {
-              "phrase": "thumbnail brief template"
-            },
-            {
-              "phrase": "YouTube thumbnail prompt"
-            },
-            {
               "phrase": "mobile-readable YouTube thumbnail"
-            },
-            {
-              "phrase": "thumbnail and title alignment"
             }
           ],
           "keywordEvidence": {
-            "provider": "web_search",
-            "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-22T10:59:07+02:00",
-            "note": "Qualitative search-intent evidence only. Current web search returned a guide whose title contains the exact phrase “YouTube Thumbnail Brief” and explains the fields creators need to brief a designer. Purdue's guide supports minimal, accessible visual direction. No measured global search volume, competition score or rising-search metric was accessed or claimed; no paid vidIQ keyword credits were used.",
-            "sources": [
+            "provider": "vidIQ",
+            "type": "estimated_monthly_searches",
+            "researchedAt": "2026-12-25T09:44:19+02:00",
+            "seedKeyword": "YouTube thumbnail design",
+            "estimatedMonthlySearches": 252371,
+            "volumeScore": 81,
+            "competition": 47,
+            "latestDailyVolume": {
+              "date": "2026-12-23",
+              "searches": 2554,
+              "changePct": 2.8
+            },
+            "topMarkets": [
               {
-                "title": "YouTube Thumbnail Brief Template: How to Give Designers or AI Better Direction",
-                "url": "https://www.overseeros.com/blog/youtube-thumbnail-brief-template",
-                "whyRelevant": "Exact phrase match in a 26 June 2026 guide; covers title promise, viewer question, focal point, proof element, constraints and approval criteria."
+                "country": "IN",
+                "sharePct": 25
               },
               {
-                "title": "Digital and Social Engagement Guide",
-                "url": "https://marcom.purdue.edu/app/uploads/2024/11/508_Purdue-DigitalSocialEngagement-Guide-Nov2024.pdf",
-                "whyRelevant": "Purdue guidance recommends authentic photography, minimal text and accessible graphic design; supports a concise, mobile-readable brief."
+                "country": "BD",
+                "sharePct": 21
+              },
+              {
+                "country": "US",
+                "sharePct": 12
               }
-            ]
+            ],
+            "relatedKeywords": [
+              {
+                "phrase": "YouTube thumbnail tutorial",
+                "estimatedMonthlySearches": 365545,
+                "volumeScore": 83,
+                "competition": 40
+              },
+              {
+                "phrase": "how to make a YouTube thumbnail",
+                "estimatedMonthlySearches": 229753,
+                "volumeScore": 80,
+                "competition": 52
+              },
+              {
+                "phrase": "YouTube thumbnail tips",
+                "estimatedMonthlySearches": 67478,
+                "volumeScore": 72,
+                "competition": 54
+              },
+              {
+                "phrase": "YouTube thumbnail size",
+                "estimatedMonthlySearches": 35217,
+                "volumeScore": 68,
+                "competition": 33
+              }
+            ],
+            "note": "vidIQ provider estimates, not audited counts or guaranteed demand. Seed estimate: 252,371 monthly searches; volume score 81/100; competition score 47/100. Latest daily estimate shown by provider: 2,554 on 2026-12-23 (+2.8% day over day). Related phrase estimates are provider-reported. Top markets are IN 25%, BD 21%, US 12%. Do not present these as exact independently measured search logs."
           },
           "currentIntentEvidence": {
             "provider": "web_search",
             "type": "qualitative_search_intent",
-            "researchedAt": "2026-11-22T10:59:07+02:00",
-            "note": "Search-intent evidence is qualitative, not volume data: an indexed 2026 guide uses the exact thumbnail-brief query and explains title promise, viewer question, focal point and proof; Purdue's guide supports concise, accessible graphic design.",
+            "researchedAt": "2026-12-25T09:44:19+02:00",
+            "note": "Qualitative content-intent evidence complements the separate vidIQ estimated-volume record. YouTube's official guidance supports accurate, concise searchable titles and simple readable thumbnails; wildlife thumbnail research favors authentic footage and one clear subject. These sources do not independently measure search volume.",
             "sources": [
               {
-                "title": "YouTube Thumbnail Brief Template: How to Give Designers or AI Better Direction",
-                "url": "https://www.overseeros.com/blog/youtube-thumbnail-brief-template",
-                "whyRelevant": "Exact phrase match in a 26 June 2026 guide; covers title promise, viewer question, focal point, proof element, constraints and approval criteria."
+                "title": "YouTube Help — Thumbnail & title tips",
+                "url": "https://support.google.com/youtube/answer/12340300?hl=en",
+                "whyRelevant": "Official guidance says titles should be accurate and succinct with important words near the beginning; thumbnails should be simple, readable and accurately represent the video."
               },
               {
-                "title": "Digital and Social Engagement Guide",
-                "url": "https://marcom.purdue.edu/app/uploads/2024/11/508_Purdue-DigitalSocialEngagement-Guide-Nov2024.pdf",
-                "whyRelevant": "Purdue guidance recommends authentic photography, minimal text and accessible graphic design; supports a concise, mobile-readable brief."
+                "title": "ThumbnailPeak — Pet and Animal YouTube Thumbnail Ideas",
+                "url": "https://thumbnailpeak.com/blog/animal-youtube-thumbnail-ideas",
+                "whyRelevant": "A recent study of 60 wildlife/animal breakout videos emphasizes genuine footage, a clear animal focal point and avoiding fabricated scenes."
+              },
+              {
+                "title": "Adobe Firefly Creator Playbook — How to Build a Content Strategy That Drives Growth",
+                "url": "https://www.youtube.com/watch?v=lY68hfm0PWM",
+                "whyRelevant": "Published 2026-11-24; discusses first frames, visual anchors and planning before scripting."
               }
             ]
           },
           "scriptEvidence": [
             {
-              "title": "YouTube Thumbnail Brief Template: How to Give Designers or AI Better Direction",
-              "url": "https://www.overseeros.com/blog/youtube-thumbnail-brief-template",
-              "whyUsed": "Exact phrase match in a 26 June 2026 guide; covers title promise, viewer question, focal point, proof element, constraints and approval criteria."
+              "title": "YouTube Help — Thumbnail & title tips",
+              "url": "https://support.google.com/youtube/answer/12340300?hl=en",
+              "whyUsed": "Official guidance says titles should be accurate and succinct with important words near the beginning; thumbnails should be simple, readable and accurately represent the video."
             },
             {
-              "title": "Digital and Social Engagement Guide",
-              "url": "https://marcom.purdue.edu/app/uploads/2024/11/508_Purdue-DigitalSocialEngagement-Guide-Nov2024.pdf",
-              "whyUsed": "Purdue guidance recommends authentic photography, minimal text and accessible graphic design; supports a concise, mobile-readable brief."
+              "title": "ThumbnailPeak — Pet and Animal YouTube Thumbnail Ideas",
+              "url": "https://thumbnailpeak.com/blog/animal-youtube-thumbnail-ideas",
+              "whyUsed": "A recent study of 60 wildlife/animal breakout videos emphasizes genuine footage, a clear animal focal point and avoiding fabricated scenes."
+            },
+            {
+              "title": "Adobe Firefly Creator Playbook — How to Build a Content Strategy That Drives Growth",
+              "url": "https://www.youtube.com/watch?v=lY68hfm0PWM",
+              "whyUsed": "Published 2026-11-24; discusses first frames, visual anchors and planning before scripting."
             }
           ],
           "hashtags": [
