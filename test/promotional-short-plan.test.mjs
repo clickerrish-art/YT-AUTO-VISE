@@ -900,13 +900,16 @@ test("2026-12-28 creator-education drafts preserve product-specific disclosure a
   const wildlifeTitle = week.items.find(row => row.id === "sonicvhibez-short-018-wildlife-video-titles");
   assert.ok(thumbnail);
   assert.ok(wildlifeTitle);
-  assert.equal(thumbnail.primaryKeyword, "YouTube thumbnail brief");
+  assert.equal(thumbnail.primaryKeyword, "YouTube thumbnail design");
   assert.ok(thumbnail.title.toLowerCase().indexOf(thumbnail.primaryKeyword) <= 24);
   assert.equal(thumbnail.productUrl, "https://selar.com/539497q11t");
   assert.equal(thumbnail.disclosure.status, "HOLD");
   assert.match(thumbnail.script, /^\[INTERNAL HOLD — NOT SPOKEN\./);
   assert.ok(thumbnail.description.indexOf("DISCLOSURE HOLD") < thumbnail.description.indexOf(thumbnail.productUrl));
-  assert.equal(thumbnail.keywordEvidence.type, "qualitative_search_intent");
+  assert.equal(thumbnail.keywordEvidence.provider, "vidIQ");
+  assert.equal(thumbnail.keywordEvidence.type, "estimated_monthly_searches");
+  assert.match(thumbnail.keywordEvidence.note, /provider estimates/i);
+  assert.equal(thumbnail.currentIntentEvidence.type, "qualitative_search_intent");
   assert.ok(thumbnail.keywordEvidence.sources.length >= 2);
   assert.equal(wildlifeTitle.primaryKeyword, "YouTube titles for wildlife videos");
   assert.ok(wildlifeTitle.title.toLowerCase().indexOf(wildlifeTitle.primaryKeyword) <= 24);
