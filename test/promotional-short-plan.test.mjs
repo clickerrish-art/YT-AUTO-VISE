@@ -910,7 +910,7 @@ test("2026-12-28 creator-education drafts preserve product-specific disclosure a
   assert.equal(thumbnail.keywordEvidence.type, "estimated_monthly_searches");
   assert.match(thumbnail.keywordEvidence.note, /provider estimates/i);
   assert.equal(thumbnail.currentIntentEvidence.type, "qualitative_search_intent");
-  assert.ok(thumbnail.keywordEvidence.sources.length >= 2);
+  assert.ok(thumbnail.currentIntentEvidence.sources.length >= 2);
   assert.equal(wildlifeTitle.primaryKeyword, "YouTube titles for wildlife videos");
   assert.ok(wildlifeTitle.title.toLowerCase().indexOf(wildlifeTitle.primaryKeyword) <= 24);
   assert.equal(wildlifeTitle.productUrl, "https://selar.com/0u19v8u99l");
