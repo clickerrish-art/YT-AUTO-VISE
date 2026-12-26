@@ -1065,3 +1065,39 @@ test("seller evidence freshness is enforced for current and future weeks, not ar
   assert.equal(sellerErrors.includes("sonicvhibez-short-003-prompt-framework"), false,
     "archived weeks must not be blocked by expired seller evidence");
 });
+
+test("2027-01-25 wildlife-title Short uses fresh qualitative intent, approved Vault disclosure and remains unscheduled", () => {
+  const week = checkedInPlan.weeks.find(candidate => candidate.weekOf === "2027-01-25");
+  const item = week?.items.find(candidate => candidate.id === "sonicvhibez-short-025-wildlife-video-titles");
+  const product = products.find(candidate => candidate.id === "wildlife-creators-vault");
+  assert.ok(item && product);
+  assert.equal(week.items.length, 2);
+  assert.equal(item.targetSeconds, 55);
+  assert.equal(item.primaryKeyword, "wildlife video titles");
+  assert.ok(item.title.toLowerCase().startsWith(item.primaryKeyword));
+  assert.equal(item.status, "DRAFT_ONLY");
+  assert.equal(item.visibility, "private");
+  assert.equal(item.productUrl, "https://selar.com/0u19v8u99l");
+  assert.equal(item.disclosure.status, "APPROVED");
+  assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
+  assert.ok(item.script.startsWith("Advertisement."));
+  assert.ok(item.script.includes(product.promotionGate.disclosure.text));
+  assert.ok(item.script.indexOf(product.promotionGate.disclosure.text) < item.script.indexOf("Complete YouTube Wildlife Creator's Vault"));
+  assert.match(item.description, /^ADVERTISEMENT$/m);
+  assert.ok(item.description.includes(product.promotionGate.disclosure.text));
+  assert.ok(item.description.toLowerCase().includes(item.primaryKeyword));
+  assert.ok(item.description.includes(item.productUrl));
+  assert.equal(item.keywordEvidence.provider, "web_search");
+  assert.equal(item.keywordEvidence.type, "qualitative_search_intent");
+  assert.match(item.keywordEvidence.note, /no live global keyword-volume/i);
+  assert.equal(item.keywordEvidence.estimatedMonthlySearches, undefined);
+  assert.equal(item.currentIntentEvidence.type, "qualitative_search_intent");
+  assert.ok(item.currentIntentEvidence.sources.some(source => source.url.includes("support.google.com/youtube")));
+  assert.ok(item.keywordPhrases.some(row => row.phrase === item.primaryKeyword));
+  assert.ok(item.hashtags.length >= 3);
+  assert.equal(item.publicationAt, undefined);
+  assert.equal(item.publishedAt, undefined);
+  assert.equal(item.scheduledAt, undefined);
+  assert.equal(item.autoPublish, undefined);
+  assert.deepEqual(validatePlan(checkedInPlan, products), []);
+});
