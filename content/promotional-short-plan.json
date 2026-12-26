@@ -2724,6 +2724,127 @@
             "Before assigning any publication slot, independently inspect the complete SonicVhibez published, private and unlisted history and the full destination schedule; calculate every actual/planned gap in Africa/Johannesburg, require at least 72 full elapsed hours, and reject any same-Africa/Johannesburg-calendar-day pair."
           ],
           "visibility": "private"
+        },
+        {
+          "id": "sonicvhibez-short-025-wildlife-video-titles",
+          "channel": "SonicVhibez",
+          "status": "DRAFT_ONLY",
+          "targetSeconds": 55,
+          "title": "Wildlife Video Titles: 5 Checks for Accurate YouTube SEO",
+          "primaryKeyword": "wildlife video titles",
+          "script": "Advertisement. This product is sold through my own Selar business; purchases generate revenue for my business. Wildlife video titles should tell viewers what the clip shows. Start with the subject: name a species only when identification is reliable. Add one visible action, such as feeding, flying or crossing, but never guess at an animal’s motive. Include location or season only when documented and safe to share. Avoid vague hype like “unbelievable encounter” unless the footage supports it. Write three options: a plain descriptive title, a question the video answers, and a concise story-led version. Compare each with the opening seconds and thumbnail. Keep the most useful words near the beginning, then check every claim against the final edit. Accurate titles set honest expectations and help the right viewer recognise the video.",
+          "description": "Wildlife video titles should name the verified subject and visible action without exaggerating what the footage shows.\n\nADVERTISEMENT\nThis product is sold through my own Selar business; purchases generate revenue for my business.\n\nResource: Complete YouTube Wildlife Creator's Vault – Premium Combo PDF\nhttps://selar.com/0u19v8u99l\n\nUse only documented species, actions, locations and dates. Avoid disclosing sensitive wildlife locations.",
+          "productId": "wildlife-creators-vault",
+          "productUrl": "https://selar.com/0u19v8u99l",
+          "disclosure": {
+            "status": "APPROVED",
+            "relationshipStatus": "OWNER_CONFIRMED_DIRECT_SALES",
+            "requiredBeforeRelease": true,
+            "approvedAt": "2026-11-10T07:00:36+02:00",
+            "approvalReference": "Owner supplied this exact viewer-facing disclosure on 2026-11-10. This wording applies only to the Complete YouTube Wildlife Creator's Vault promotion."
+          },
+          "visibility": "private",
+          "keywordPhrases": [
+            {
+              "phrase": "wildlife video titles"
+            },
+            {
+              "phrase": "how to write wildlife video titles"
+            },
+            {
+              "phrase": "YouTube titles for wildlife videos"
+            },
+            {
+              "phrase": "accurate wildlife video title"
+            },
+            {
+              "phrase": "wildlife video title ideas"
+            }
+          ],
+          "keywordEvidence": {
+            "provider": "web_search",
+            "type": "qualitative_search_intent",
+            "researchedAt": "2026-12-26T09:18:04+02:00",
+            "note": "Fresh 26 December 2026 qualitative search-intent research. Official YouTube guidance supports accurate, concise searchable titles and placing important subject words near the beginning. vidIQ title-writing guidance supports a clear promise matched to the actual footage. Wildlife title examples reinforce using verified species and observable actions. No live global keyword-volume, competition or trend metric was accessed; no vidIQ credits were spent.",
+            "sources": [
+              {
+                "title": "Thumbnail and title tips — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12340300?hl=en",
+                "whyRelevant": "Official guidance calls for accurate, succinct titles with the most important words near the beginning and searchable wording that clearly tells viewers what to expect."
+              },
+              {
+                "title": "How to Write YouTube Titles: 9 Best Practices — vidIQ",
+                "url": "https://vidiq.com/blog/post/youtube-video-title/",
+                "whyRelevant": "Creator-education guidance recommends clear promises, natural keyword use, and matching the title and thumbnail to the actual video."
+              },
+              {
+                "title": "How to Write a Nature Title for YouTube",
+                "url": "https://creaseed.ai/academy/video-title-write-youtube-video",
+                "whyRelevant": "Wildlife-specific examples emphasize naming only verified species and describing actions, settings and audio that the footage actually shows."
+              }
+            ]
+          },
+          "currentIntentEvidence": {
+            "provider": "web_search",
+            "type": "qualitative_search_intent",
+            "researchedAt": "2026-12-26T09:18:04+02:00",
+            "note": "Qualitative intent evidence only: creators need help writing accurate, searchable titles, and wildlife titles must be grounded in what the footage proves. No measured search volume or ranking claim.",
+            "sources": [
+              {
+                "title": "Thumbnail and title tips — YouTube Help",
+                "url": "https://support.google.com/youtube/answer/12340300?hl=en",
+                "whyRelevant": "Official guidance calls for accurate, succinct titles with the most important words near the beginning and searchable wording that clearly tells viewers what to expect."
+              },
+              {
+                "title": "How to Write YouTube Titles: 9 Best Practices — vidIQ",
+                "url": "https://vidiq.com/blog/post/youtube-video-title/",
+                "whyRelevant": "Creator-education guidance recommends clear promises, natural keyword use, and matching the title and thumbnail to the actual video."
+              },
+              {
+                "title": "How to Write a Nature Title for YouTube",
+                "url": "https://creaseed.ai/academy/video-title-write-youtube-video",
+                "whyRelevant": "Wildlife-specific examples emphasize naming only verified species and describing actions, settings and audio that the footage actually shows."
+              }
+            ]
+          },
+          "scriptEvidence": [
+            {
+              "title": "Thumbnail and title tips — YouTube Help",
+              "url": "https://support.google.com/youtube/answer/12340300?hl=en",
+              "whyUsed": "Official guidance calls for accurate, succinct titles with the most important words near the beginning and searchable wording that clearly tells viewers what to expect."
+            },
+            {
+              "title": "How to Write YouTube Titles: 9 Best Practices — vidIQ",
+              "url": "https://vidiq.com/blog/post/youtube-video-title/",
+              "whyUsed": "Creator-education guidance recommends clear promises, natural keyword use, and matching the title and thumbnail to the actual video."
+            },
+            {
+              "title": "How to Write a Nature Title for YouTube",
+              "url": "https://creaseed.ai/academy/video-title-write-youtube-video",
+              "whyUsed": "Wildlife-specific examples emphasize naming only verified species and describing actions, settings and audio that the footage actually shows."
+            }
+          ],
+          "hashtags": [
+            "#WildlifeVideo",
+            "#YouTubeTitles",
+            "#WildlifeFilmmaking",
+            "#YouTubeSEO",
+            "#CreatorEducation"
+          ],
+          "thumbnailDirection": "Use a typography-only title worksheet: SUBJECT / ACTION / CONTEXT / PROOF. If a real wildlife frame is later added, it must be original owner-supplied footage with verified source, creator and usage rights; never stage or invent an encounter.",
+          "productionChecklist": [
+            "Use only a species identification supported by reliable evidence; broaden the wording if uncertain.",
+            "Describe observable action only; do not infer animal motives or fabricate a dramatic event.",
+            "Include location, date or habitat only when documented and safe to disclose.",
+            "Use the exact owner-approved ADVERTISEMENT identifier and direct-sales disclosure for the Vault.",
+            "Recheck the exact Selar listing and seller Click 47 before release; registry seller evidence was last verified 2026-11-21 and is now stale.",
+            "Use original creator-captured wildlife footage only, with exact file hash, provenance and written rights evidence; no stock or AI-generated wildlife substitute.",
+            "Record and time the narration; confirm the 55-second target against final audio.",
+            "Use synchronized captions and check mobile-safe 9:16 framing.",
+            "Complete factual, rights, thumbnail and human playback review against final asset hashes.",
+            "Keep private and DRAFT_ONLY; do not upload, schedule or publish.",
+            "Do not assign a publication slot until complete SonicVhibez published/private/unlisted history and the destination schedule are inspected; calculate all gaps in Africa/Johannesburg, require at least 72 full elapsed hours, and reject same-calendar-day pairs."
+          ]
         }
       ]
     }
