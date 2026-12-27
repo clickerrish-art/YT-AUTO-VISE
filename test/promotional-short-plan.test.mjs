@@ -1127,3 +1127,41 @@ test("2027-01-25 wildlife video titles draft matches the exact Vault disclosure 
   assert.equal(item.autoPublish, undefined);
   assert.deepEqual(validatePlan(checkedInPlan, products), []);
 });
+
+test("2027-02-01 wildlife documentary storyboard Short is a researched, disclosed, private draft with the mandatory spacing gate", () => {
+  const week = checkedInPlan.weeks.find(candidate => candidate.weekOf === "2027-02-01");
+  const item = week?.items.find(candidate => candidate.id === "sonicvhibez-short-026-wildlife-documentary-storyboard");
+  const product = products.find(candidate => candidate.id === "wildlife-creators-vault");
+  assert.ok(item && product);
+  assert.equal(week.items.length, 1);
+  assert.equal(item.targetSeconds, 55);
+  assert.equal(item.primaryKeyword, "wildlife documentary storyboard");
+  assert.ok(item.title.toLowerCase().startsWith(item.primaryKeyword));
+  assert.equal(item.status, "DRAFT_ONLY");
+  assert.equal(item.visibility, "private");
+  assert.equal(item.productUrl, product.url);
+  assert.equal(item.disclosure.status, "APPROVED");
+  assert.equal(item.disclosure.approvedAt, product.promotionGate.disclosure.approvedAt);
+  assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
+  assert.ok(item.script.startsWith("Advertisement."));
+  assert.ok(item.script.includes(product.promotionGate.disclosure.text));
+  assert.match(item.description, /^ADVERTISEMENT$/m);
+  assert.ok(item.description.includes(product.promotionGate.disclosure.text));
+  assert.ok(item.description.includes(item.productUrl));
+  assert.equal(item.keywordEvidence.provider, "web_search");
+  assert.equal(item.keywordEvidence.type, "qualitative_search_intent");
+  assert.equal(item.keywordEvidence.estimatedMonthlySearches, undefined);
+  assert.ok(item.keywordEvidence.sources.length >= 3);
+  assert.ok(item.keywordPhrases.some(row => row.phrase === item.primaryKeyword));
+  assert.ok(item.productionChecklist.some(check =>
+    /complete SonicVhibez published.*private.*unlisted history/i.test(check)
+    && /full destination schedule/i.test(check)
+    && /at least 72 full elapsed hours/i.test(check)
+    && /same-Africa.Johannesburg-calendar-day/i.test(check)
+  ));
+  assert.equal(item.publicationAt, undefined);
+  assert.equal(item.publishedAt, undefined);
+  assert.equal(item.scheduledAt, undefined);
+  assert.equal(item.autoPublish, undefined);
+  assert.deepEqual(validatePlan(checkedInPlan, products), []);
+});
