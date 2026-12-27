@@ -2741,7 +2741,7 @@
             "relationshipStatus": "OWNER_CONFIRMED_DIRECT_SALES",
             "requiredBeforeRelease": true,
             "approvedAt": "2026-11-10T07:00:36+02:00",
-            "approvalReference": "Owner supplied this exact viewer-facing disclosure on 2026-11-10. This wording applies only to the Complete YouTube Wildlife Creator's Vault promotion."
+            "approvalReference": "Owner supplied this exact viewer-facing disclosure in a user-authored ChatGPT message on 2026-11-10 at 07:00:36+02:00: “This product is sold through my own Selar business; purchases generate revenue for my business.” The owner followed on 2026-11-10 at 07:23:41+02:00 with an instruction to proceed to completion while guarding against policy violations. This wording applies only to the Complete YouTube Wildlife Creator's Vault promotion."
           },
           "visibility": "private",
           "keywordPhrases": [
@@ -2843,7 +2843,8 @@
             "Use synchronized captions and check mobile-safe 9:16 framing.",
             "Complete factual, rights, thumbnail and human playback review against final asset hashes.",
             "Keep private and DRAFT_ONLY; do not upload, schedule or publish.",
-            "Do not assign a publication slot until complete SonicVhibez published/private/unlisted history and the destination schedule are inspected; calculate all gaps in Africa/Johannesburg, require at least 72 full elapsed hours, and reject same-calendar-day pairs."
+            "Do not assign a publication slot until complete SonicVhibez published/private/unlisted history and the destination schedule are inspected; calculate all gaps in Africa/Johannesburg, require at least 72 full elapsed hours, and reject same-calendar-day pairs.",
+            "Before assigning any publication slot, independently inspect complete SonicVhibez published/private/unlisted history and the full destination schedule; calculate every actual/planned gap in Africa/Johannesburg, require at least 72 full elapsed hours, and reject any same-Africa/Johannesburg-calendar-day pair."
           ]
         }
       ]
