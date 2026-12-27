@@ -1101,3 +1101,29 @@ test("2027-01-25 wildlife-title Short uses fresh qualitative intent, approved Va
   assert.equal(item.autoPublish, undefined);
   assert.deepEqual(validatePlan(checkedInPlan, products), []);
 });
+
+test("2027-01-25 wildlife video titles draft matches the exact Vault disclosure and mandatory spacing gate", () => {
+  const week = checkedInPlan.weeks.find(candidate => candidate.weekOf === "2027-01-25");
+  const item = week?.items.find(candidate => candidate.id === "sonicvhibez-short-025-wildlife-video-titles");
+  const product = products.find(candidate => candidate.id === "wildlife-creators-vault");
+  assert.ok(item && product);
+  assert.equal(week.items.length, 2);
+  assert.equal(item.disclosure.status, "APPROVED");
+  assert.equal(item.disclosure.relationshipStatus, "OWNER_CONFIRMED_DIRECT_SALES");
+  assert.equal(item.disclosure.requiredBeforeRelease, true);
+  assert.equal(item.disclosure.approvedAt, product.promotionGate.disclosure.approvedAt);
+  assert.equal(item.disclosure.approvalReference, product.promotionGate.disclosure.approvalReference);
+  assert.ok(item.productionChecklist.some(check =>
+    /complete SonicVhibez published.*private.*unlisted history/i.test(check)
+    && /full destination schedule/i.test(check)
+    && /at least 72 full elapsed hours/i.test(check)
+    && /same-Africa.Johannesburg-calendar-day/i.test(check)
+  ));
+  assert.equal(item.status, "DRAFT_ONLY");
+  assert.equal(item.visibility, "private");
+  assert.equal(item.publicationAt, undefined);
+  assert.equal(item.publishedAt, undefined);
+  assert.equal(item.scheduledAt, undefined);
+  assert.equal(item.autoPublish, undefined);
+  assert.deepEqual(validatePlan(checkedInPlan, products), []);
+});
