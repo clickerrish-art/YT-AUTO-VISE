@@ -2893,22 +2893,22 @@
             "provider": "web_search",
             "type": "qualitative_search_intent",
             "researchedAt": "2026-12-28T09:52:00+02:00",
-            "note": "Fresh 28 December 2026 qualitative search-intent review. Public results show tutorials and educational material specifically addressing wildlife documentary research, story arcs, storyboards, scene sequences and shot lists. No measured global search volume is available; competition and trend metrics were not obtained. No paid vidIQ credits were used.",
+            "note": "Fresh 28 December 2026 qualitative search-intent review. Current public results include wildlife-filmmaking tutorials and a recent storyboard/script/shot-planning guide. Qualitative evidence only: no measured volume, competition or trend metrics were obtained; no paid keyword credits were used.",
             "sources": [
               {
-                "title": "Wildlife Documentary Filmmaking 101 — Conservation Film Foundation",
-                "url": "https://conservationfilmfoundation.org/outreach-action/courses/meft/lessons/lesson-1/",
-                "whyRelevant": "Provides a documentary-planning sequence: research the subject, identify a narrative arc, outline scenes and sequences, then craft the script."
+                "title": "How to Storyboard, Script, and Film a YouTube Video — DocumentaryTube (4 October 2026)",
+                "url": "https://www.documentarytube.com/blog/how-to-storyboard-script-and-film-youtube-videos/",
+                "whyRelevant": "Recent educational guide explicitly connects story purpose, storyboarding, shot planning and filming."
               },
               {
-                "title": "Wildlife Filmmaking 101: Shooting for the Edit — GEO Pictorial",
-                "url": "https://www.youtube.com/watch?v=1di4rontvMU",
-                "whyRelevant": "A practical wildlife-filming tutorial includes a storyboard and shot-list segment and explains filming a sequence for editing."
-              },
-              {
-                "title": "How to Make a Wildlife Documentary — Filming The Wild",
+                "title": "How To Make A Wildlife Documentary — Filming The Wild",
                 "url": "https://filmingthewild.com/how-to-make-a-wildlife-documentary/",
-                "whyRelevant": "Describes research, storyboarding, scripting, scheduling, shot lists, production and post-production as connected planning stages."
+                "whyRelevant": "Wildlife-specific creator guidance describes research, storyboarding, scripts, schedules and shot lists as linked planning stages."
+              },
+              {
+                "title": "How to | Wildlife filmmaking with Tania Esteban — Wex Photo Video (2 March 2026)",
+                "url": "https://www.youtube.com/watch?v=AvdtoyUShJQ",
+                "whyRelevant": "Recent wildlife-filmmaking tutorial includes planning/preparation, choosing a filming location, composition and adapting to wildlife."
               }
             ]
           },
@@ -2916,40 +2916,40 @@
             "provider": "web_search",
             "type": "qualitative_search_intent",
             "researchedAt": "2026-12-28T09:52:00+02:00",
-            "note": "The exact long-tail phrase is a best-evidence intent choice based on current results for wildlife documentary planning and storyboard/shot-list tutorials. No measured global search volume is available; competition and trend metrics were not obtained.",
+            "note": "Qualitative search-intent evidence only. The exact long-tail phrase is a best-evidence intent choice based on wildlife documentary planning and storyboard/shot-list tutorials. No measured volume is available; global search-volume, competition and trend metrics were not obtained.",
             "sources": [
               {
-                "title": "Wildlife Documentary Filmmaking 101 — Conservation Film Foundation",
-                "url": "https://conservationfilmfoundation.org/outreach-action/courses/meft/lessons/lesson-1/",
-                "whyRelevant": "Provides a documentary-planning sequence: research the subject, identify a narrative arc, outline scenes and sequences, then craft the script."
+                "title": "How to Storyboard, Script, and Film a YouTube Video — DocumentaryTube (4 October 2026)",
+                "url": "https://www.documentarytube.com/blog/how-to-storyboard-script-and-film-youtube-videos/",
+                "whyRelevant": "Recent educational guide explicitly connects story purpose, storyboarding, shot planning and filming."
               },
               {
-                "title": "Wildlife Filmmaking 101: Shooting for the Edit — GEO Pictorial",
-                "url": "https://www.youtube.com/watch?v=1di4rontvMU",
-                "whyRelevant": "A practical wildlife-filming tutorial includes a storyboard and shot-list segment and explains filming a sequence for editing."
-              },
-              {
-                "title": "How to Make a Wildlife Documentary — Filming The Wild",
+                "title": "How To Make A Wildlife Documentary — Filming The Wild",
                 "url": "https://filmingthewild.com/how-to-make-a-wildlife-documentary/",
-                "whyRelevant": "Describes research, storyboarding, scripting, scheduling, shot lists, production and post-production as connected planning stages."
+                "whyRelevant": "Wildlife-specific creator guidance describes research, storyboarding, scripts, schedules and shot lists as linked planning stages."
+              },
+              {
+                "title": "How to | Wildlife filmmaking with Tania Esteban — Wex Photo Video (2 March 2026)",
+                "url": "https://www.youtube.com/watch?v=AvdtoyUShJQ",
+                "whyRelevant": "Recent wildlife-filmmaking tutorial includes planning/preparation, choosing a filming location, composition and adapting to wildlife."
               }
             ]
           },
           "scriptEvidence": [
             {
-              "title": "Wildlife Documentary Filmmaking 101 — Conservation Film Foundation",
-              "url": "https://conservationfilmfoundation.org/outreach-action/courses/meft/lessons/lesson-1/",
-              "whyUsed": "Provides a documentary-planning sequence: research the subject, identify a narrative arc, outline scenes and sequences, then craft the script."
+              "title": "How to Storyboard, Script, and Film a YouTube Video — DocumentaryTube (4 October 2026)",
+              "url": "https://www.documentarytube.com/blog/how-to-storyboard-script-and-film-youtube-videos/",
+              "whyUsed": "Recent educational guide explicitly connects story purpose, storyboarding, shot planning and filming."
             },
             {
-              "title": "Wildlife Filmmaking 101: Shooting for the Edit — GEO Pictorial",
-              "url": "https://www.youtube.com/watch?v=1di4rontvMU",
-              "whyUsed": "A practical wildlife-filming tutorial includes a storyboard and shot-list segment and explains filming a sequence for editing."
-            },
-            {
-              "title": "How to Make a Wildlife Documentary — Filming The Wild",
+              "title": "How To Make A Wildlife Documentary — Filming The Wild",
               "url": "https://filmingthewild.com/how-to-make-a-wildlife-documentary/",
-              "whyUsed": "Describes research, storyboarding, scripting, scheduling, shot lists, production and post-production as connected planning stages."
+              "whyUsed": "Wildlife-specific creator guidance describes research, storyboarding, scripts, schedules and shot lists as linked planning stages."
+            },
+            {
+              "title": "How to | Wildlife filmmaking with Tania Esteban — Wex Photo Video (2 March 2026)",
+              "url": "https://www.youtube.com/watch?v=AvdtoyUShJQ",
+              "whyUsed": "Recent wildlife-filmmaking tutorial includes planning/preparation, choosing a filming location, composition and adapting to wildlife."
             }
           ],
           "hashtags": [
