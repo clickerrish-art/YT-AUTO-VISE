@@ -37,10 +37,11 @@ Keep plans flexible and narrate only what your footage and reliable research sup
 - how to plan a wildlife documentary
 - wildlife filming sequence
 
-**Evidence note:** Fresh 28 December 2026 qualitative search-intent review. Public results show tutorials and educational material specifically addressing wildlife documentary research, story arcs, storyboards, scene sequences and shot lists. No measured global search volume is available; competition and trend metrics were not obtained. No paid vidIQ credits were used.
+**Evidence note:** Fresh 31 December 2026 qualitative search-intent review. Current search results surfaced wildlife-documentary lessons on research, narrative structure and character development, alongside documentary shot-list guidance on converting a script into ordered shots. The phrase cluster matches the four-frame storyboard lesson. No measured global search volume, autocomplete counts, competition scores or trend indices were returned. Public YouTube view/like counts are engagement only, not search-volume evidence. No paid vidIQ credits were used.
 
 Sources:
 - Wildlife Documentary Filmmaking 101 — Conservation Film Foundation: https://conservationfilmfoundation.org/outreach-action/courses/meft/lessons/lesson-1/
+- Documentary Shot List Template & Guide — StudioBinder: https://www.studiobinder.com/templates/shot-list/documentary-shot-list-template/
 - Wildlife Filmmaking 101: Shooting for the Edit — GEO Pictorial: https://www.youtube.com/watch?v=1di4rontvMU
 - How to Make a Wildlife Documentary — Filming The Wild: https://filmingthewild.com/how-to-make-a-wildlife-documentary/
 
